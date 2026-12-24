@@ -1,0 +1,1125 @@
+{
+  "format": 1,
+  "name": "Lumaframe – official add-ons",
+  "updated": "2026-12-24",
+  "extensions": [
+    {
+      "id": "tmdb",
+      "name": "TMDB",
+      "version": "1.6.0",
+      "author": "Ondřej Klučka",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://www.themoviedb.org/",
+      "icon": "film",
+      "builtin": true,
+      "description": {
+        "cs": "Metadata (popis, žánry, hodnocení, věková hranice, názvy dílů) a obrázky filmů a seriálů v jazyce metadat knihovny. Údaje z NFO mají přednost.",
+        "en": "Metadata (plot, genres, rating, certification, episode titles) and images for movies and series in the library metadata language. NFO data takes precedence."
+      },
+      "points": [
+        "metadata",
+        "images"
+      ],
+      "libraryTypes": [
+        "movies",
+        "shows",
+        "mixed"
+      ],
+      "domains": [
+        "themoviedb.org",
+        "tmdb.org"
+      ],
+      "changelog": [
+        {
+          "version": "1.6.0",
+          "date": "2026-12-01",
+          "changes": {
+            "cs": [
+              "Wikipedie je samostatný rozšiřující doplněk: životopisy a místa narození z Wikipedie doplňuje doplněk Wikipedie (TMDB posílá dotazy jen na themoviedb.org a tmdb.org)."
+            ],
+            "en": [
+              "Wikipedia is a separate extending add-on: biographies and birthplaces from Wikipedia come from the Wikipedia add-on (TMDB only contacts themoviedb.org and tmdb.org)."
+            ]
+          }
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-11-20",
+          "changes": {
+            "cs": [
+              "Země výroby v jazyce metadat podle kódu země („Spojené státy“, „Česko“)."
+            ],
+            "en": [
+              "Production countries in the metadata language by country code."
+            ]
+          }
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-11-20",
+          "changes": {
+            "cs": [
+              "Životopis osoby v jazyce metadat: když ho TMDB nemá, vezme se z Wikipedie (přes Wikidata) se zdrojem.",
+              "Záložní anglický životopis je označený, web na něj upozorní.",
+              "Úplná filmografie osoby včetně titulů mimo knihovnu."
+            ],
+            "en": [
+              "Person biography in the metadata language: from Wikipedia (via Wikidata) when TMDB lacks it, with the source.",
+              "Fallback English biographies are marked and the web shows a notice.",
+              "Full filmography of a person including titles outside the library."
+            ]
+          }
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-11-20",
+          "changes": {
+            "cs": [
+              "Kompletní obsazení a štáb filmů a seriálů; u dílů hosté a štáb.",
+              "Osoby jednou na serveru podle TMDB ID: fotka, životopis, narození a úmrtí.",
+              "Nastavení „Herci a štáb“."
+            ],
+            "en": [
+              "Full cast and crew of movies and series; guest stars and crew of episodes.",
+              "People stored once on the server by TMDB ID: photo, biography, birth and death.",
+              "“Cast and crew” setting."
+            ]
+          }
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-11-20",
+          "changes": {
+            "cs": [
+              "Metadata filmů a seriálů: popis, původní název, slogan, žánry, délka, hodnocení, věková hranice, studia.",
+              "U seriálů názvy a popisy řad a dílů; chybějící překlad doplní angličtina.",
+              "Nastavení: metadata a obrázky lze zapnout zvlášť; volba, zda přepisovat i údaje z NFO.",
+              "Hledání podle IMDb ID z NFO; při hledání podle názvu jen výsledek se shodným rokem (±1)."
+            ],
+            "en": [
+              "Movie and series metadata: plot, original title, tagline, genres, runtime, rating, certification, studios.",
+              "Season and episode titles and plots for series; missing translations fall back to English.",
+              "Settings: metadata and images can be enabled separately; option to override NFO data.",
+              "Lookup by IMDb ID from NFO; title search only accepts a result with a matching year (±1)."
+            ]
+          }
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-11-20",
+          "changes": {
+            "cs": [
+              "Jazyk textů na plakátech a logu se řídí jazykem metadat knihovny (vlastní jazyk knihovny, jinak výchozí jazyk metadat)."
+            ],
+            "en": [
+              "Text on posters and logos follows the library metadata language (library override or default metadata language)."
+            ]
+          }
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-19",
+          "changes": {
+            "cs": [
+              "Plakáty, pozadí a loga filmů a seriálů, které je nemají ve složce.",
+              "Hledání podle TMDB ID z NFO, jinak podle názvu a roku.",
+              "Texty na plakátu a logu v jazyce doplňku (cs, sk, en, de), pozadí bez textu."
+            ],
+            "en": [
+              "Posters, backdrops and logos for movies and series without them in the folder.",
+              "Lookup by the TMDB ID from NFO, otherwise by title and year.",
+              "Text on posters and logos in the add-on language (cs, sk, en, de), textless backdrops."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "musicbrainz",
+      "name": "MusicBrainz / Cover Art Archive",
+      "version": "1.2.0",
+      "author": "Ondřej Klučka",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://musicbrainz.org/",
+      "icon": "music",
+      "builtin": true,
+      "description": {
+        "cs": "Obaly alb, která nemají obrázek ve složce ani v souborech, a metadata hudby: země a žánry interpreta, datum vydání a žánry alba. Údaje z NFO a štítků mají přednost.",
+        "en": "Covers for albums without an image in the folder or the files, and music metadata: artist country and genres, album release date and genres. NFO and tag data take precedence."
+      },
+      "points": [
+        "images",
+        "metadata"
+      ],
+      "libraryTypes": [
+        "music"
+      ],
+      "domains": [
+        "musicbrainz.org",
+        "coverartarchive.org",
+        "archive.org"
+      ],
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-01",
+          "changes": {
+            "cs": [
+              "Metadata hudby: země a žánry interpreta, datum prvního vydání a žánry alba.",
+              "Wikidata ID interpreta a alba pro doplněk Wikipedie (popis interpreta a alba).",
+              "Metadata jdou vypnout zvlášť (Nastavení → Metadata hudby)."
+            ],
+            "en": [
+              "Music metadata: artist country and genres, album first release date and genres.",
+              "Wikidata IDs of artists and albums for the Wikipedia add-on (artist and album descriptions).",
+              "Metadata can be turned off separately (Settings → Music metadata)."
+            ]
+          }
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-11-19",
+          "changes": {
+            "cs": [
+              "Ohleduplně 1 dotaz za 5 s (pravidla dovolují 1 za sekundu).",
+              "Po odpovědi 503 (přetížení) čeká 30 s a dotaz jednou zopakuje.",
+              "Výpadek MusicBrainz se nepamatuje jako „obal nenalezen“.",
+              "Při výpadku jen jeden pokus za běh."
+            ],
+            "en": [
+              "Considerate pace of 1 request per 5 s (the rules allow 1 per second).",
+              "After a 503 response (overload) waits 30 s and retries once.",
+              "A MusicBrainz outage is not remembered as “cover not found”.",
+              "Only one attempt per run during an outage."
+            ]
+          }
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-11-19",
+          "changes": {
+            "cs": [
+              "Obaly alb bez obrázku ve složce i v souborech podle názvu a interpreta (Cover Art Archive)."
+            ],
+            "en": [
+              "Covers for albums without an image in the folder or files, by title and artist (Cover Art Archive)."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "wikipedia",
+      "name": "Wikipedie",
+      "version": "1.0.0",
+      "author": "Ondřej Klučka",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://www.wikipedia.org/",
+      "icon": "globe",
+      "builtin": true,
+      "description": {
+        "cs": "Životopisy a místa narození osob a popisy interpretů a alb z Wikipedie v jazyce metadat, se zdrojem. Rozšiřuje doplňky TMDB a MusicBrainz: pracuje jen s tím, co spárovaly.",
+        "en": "Biographies and birthplaces of people and descriptions of artists and albums from Wikipedia in the metadata language, with the source. Extends the TMDB and MusicBrainz add-ons: works only with what they matched."
+      },
+      "points": [
+        "enrichment"
+      ],
+      "libraryTypes": [
+        "movies",
+        "shows",
+        "mixed",
+        "music"
+      ],
+      "domains": [
+        "wikipedia.org",
+        "wikidata.org"
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-01",
+          "changes": {
+            "cs": [
+              "Samostatný rozšiřující doplněk (dřív součást TMDB): životopis osoby v jazyce metadat, když ho TMDB nemá, a místo narození v jazyce metadat.",
+              "Popis interpreta a alba spárovaného doplňkem MusicBrainz."
+            ],
+            "en": [
+              "Separate extending add-on (formerly part of TMDB): person biography in the metadata language when TMDB lacks it, and birthplace in the metadata language.",
+              "Description of artists and albums matched by the MusicBrainz add-on."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "lrclib",
+      "name": "LRCLIB",
+      "version": "1.0.0",
+      "author": "Ondřej Klučka",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://lrclib.net/",
+      "icon": "music",
+      "builtin": true,
+      "description": {
+        "cs": "Texty písní z otevřené databáze LRCLIB – synchronizované (řádek po řádku s hudbou) i prosté. Místní soubory .lrc a .txt a text ve štítcích mají přednost.",
+        "en": "Song lyrics from the open LRCLIB database – synced (line by line with the music) and plain. Local .lrc and .txt files and lyrics in tags take precedence."
+      },
+      "points": [
+        "lyrics"
+      ],
+      "libraryTypes": [
+        "music"
+      ],
+      "domains": [
+        "lrclib.net"
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-01",
+          "changes": {
+            "cs": [
+              "Synchronizované a prosté texty písní podle interpreta, názvu, alba a délky skladby."
+            ],
+            "en": [
+              "Synced and plain song lyrics by artist, title, album and track length."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "opensubtitles",
+      "name": "OpenSubtitles",
+      "version": "1.0.0",
+      "author": "Ondřej Klučka",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://www.opensubtitles.com/",
+      "icon": "subtitles",
+      "builtin": true,
+      "description": {
+        "cs": "Titulky k filmům a dílům seriálů z OpenSubtitles.com – podle hashe souboru (časování přesně k vašemu souboru), ID a jazyků. Uloží se vedle videa s kódem jazyka.",
+        "en": "Subtitles for movies and episodes from OpenSubtitles.com – by file hash (timed exactly to your file), IDs and languages. Saved next to the video with the language code."
+      },
+      "points": [
+        "subtitles"
+      ],
+      "libraryTypes": [
+        "movies",
+        "shows",
+        "mixed",
+        "videos"
+      ],
+      "domains": [
+        "opensubtitles.com"
+      ],
+      "changelog": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Hledání podle hashe souboru, ID a jazyků; stažení SRT vedle videa."
+            ],
+            "en": [
+              "Search by file hash, IDs and languages; SRT download next to the video."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "oneplay",
+      "name": "Oneplay",
+      "version": "0.5.1",
+      "author": "Ondřej Klučka",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://forgejo.klucon.cz/lumaframe/lumaframe-addon-oneplay",
+      "icon": "film",
+      "description": {
+        "cs": "Videotéka Oneplay s vyhledáváním filmů a seriálů, díly a předáním streamu přehrávači. Živá TV: stanice z předplatného, skupiny kanálů a program.",
+        "en": "Oneplay video library with movie and series search, episodes and playback information. Live TV: channels from your subscription, channel groups and TV guide."
+      },
+      "points": [
+        "video-on-demand",
+        "live-tv"
+      ],
+      "libraryTypes": [],
+      "domains": [
+        "http.cms.jyxo.cz",
+        "ws.cms.jyxo.cz",
+        "eboxcz-ott-images.ssl.cdn.cra.cz",
+        "cdn.tv.cetin.cz",
+        "bender-prod-tm.tv.cetin.cz",
+        "bender-preprod-tm.tv.cetin.cz"
+      ],
+      "package": {
+        "url": "https://klucon.github.io/lumaframe-addons/v1/extensions/oneplay/0.5.1/lumaframe-addon-oneplay-0.5.1.zip",
+        "sha256": "d07b8b83456411a7ef8cb60a2fc3d6acabd031f4d6916f4b2e29b5fd1b5e78d8",
+        "keyId": "lumaframe-2026",
+        "descriptor": "eyJpZCI6Im9uZXBsYXkiLCJuYW1lIjoiT25lcGxheSIsInZlcnNpb24iOiIwLjUuMSIsImF1dGhvciI6Ik9uZMWZZWogS2x1xI1rYSIsImxpY2Vuc2UiOiJBR1BMLTMuMC1vci1sYXRlciIsImhvbWVwYWdlIjoiaHR0cHM6Ly9mb3JnZWpvLmtsdWNvbi5jei9sdW1hZnJhbWUvbHVtYWZyYW1lLWFkZG9uLW9uZXBsYXkiLCJpY29uIjoiZmlsbSIsImRlc2NyaXB0aW9uIjp7ImNzIjoiVmlkZW90w6lrYSBPbmVwbGF5IHMgdnlobGVkw6F2w6Fuw61tIGZpbG3FryBhIHNlcmnDoWzFrywgZMOtbHkgYSBwxZllZMOhbsOtbSBzdHJlYW11IHDFmWVocsOhdmHEjWkuIMW9aXbDoSBUVjogc3RhbmljZSB6IHDFmWVkcGxhdG7DqWhvLCBza3VwaW55IGthbsOhbMWvIGEgcHJvZ3JhbS4iLCJlbiI6Ik9uZXBsYXkgdmlkZW8gbGlicmFyeSB3aXRoIG1vdmllIGFuZCBzZXJpZXMgc2VhcmNoLCBlcGlzb2RlcyBhbmQgcGxheWJhY2sgaW5mb3JtYXRpb24uIExpdmUgVFY6IGNoYW5uZWxzIGZyb20geW91ciBzdWJzY3JpcHRpb24sIGNoYW5uZWwgZ3JvdXBzIGFuZCBUViBndWlkZS4ifSwicG9pbnRzIjpbInZpZGVvLW9uLWRlbWFuZCIsImxpdmUtdHYiXSwibGlicmFyeVR5cGVzIjpbXSwiZG9tYWlucyI6WyJodHRwLmNtcy5qeXhvLmN6Iiwid3MuY21zLmp5eG8uY3oiLCJlYm94Y3otb3R0LWltYWdlcy5zc2wuY2RuLmNyYS5jeiIsImNkbi50di5jZXRpbi5jeiIsImJlbmRlci1wcm9kLXRtLnR2LmNldGluLmN6IiwiYmVuZGVyLXByZXByb2QtdG0udHYuY2V0aW4uY3oiXSwiYXBpVmVyc2lvbiI6MiwicnVudGltZSI6eyJtYWluQ2xhc3MiOiJjei5rbHVjb24ubHVtYWZyYW1lLmFkZG9uLm9uZXBsYXkuTWFpbkt0IiwiZW52UHJlZml4IjoiT05FUExBWSIsInRva2VuRW52IjoiT05FUExBWV9BRERPTl9UT0tFTiIsImJpbmRFbnYiOiJPTkVQTEFZX0JJTkQiLCJwb3J0RW52IjoiT05FUExBWV9QT1JUIn0sInNldHRpbmdzIjpbeyJrZXkiOiJlbWFpbCIsImVudiI6Ik9ORVBMQVlfRU1BSUwiLCJ0eXBlIjoic2VjcmV0IiwicmVxdWlyZWQiOnRydWUsInBhZ2UiOiJhY2NvdW50IiwibGFiZWwiOnsiY3MiOiJFLW1haWwgT25lcGxheSIsImVuIjoiT25lcGxheSBlbWFpbCJ9fSx7ImtleSI6InBhc3N3b3JkIiwiZW52IjoiT05FUExBWV9QQVNTV09SRCIsInR5cGUiOiJzZWNyZXQiLCJyZXF1aXJlZCI6dHJ1ZSwicGFnZSI6ImFjY291bnQiLCJsYWJlbCI6eyJjcyI6Ikhlc2xvIE9uZXBsYXkiLCJlbiI6Ik9uZXBsYXkgcGFzc3dvcmQifX0seyJrZXkiOiJwcm9maWxlIiwiZW52IjoiT05FUExBWV9QUk9GSUxFIiwidHlwZSI6InRleHQiLCJwYWdlIjoiYWNjb3VudCIsImxhYmVsIjp7ImNzIjoiUHJvZmlsIE9uZXBsYXkiLCJlbiI6Ik9uZXBsYXkgcHJvZmlsZSJ9LCJoZWxwIjp7ImNzIjoiUMWZZXNuw70gbsOhemV2IHByb2ZpbHU7IG51dG7DvSwga2R5xb4gbcOhIMO6xI1ldCB2w61jIHByb2ZpbMWvLiIsImVuIjoiRXhhY3QgcHJvZmlsZSBuYW1lOyByZXF1aXJlZCB3aGVuIHRoZSBhY2NvdW50IGhhcyBzZXZlcmFsIHByb2ZpbGVzLiJ9fSx7ImtleSI6InByb2ZpbGUtcGluIiwiZW52IjoiT05FUExBWV9QUk9GSUxFX1BJTiIsInR5cGUiOiJzZWNyZXQiLCJwYWdlIjoiYWNjb3VudCIsImxhYmVsIjp7ImNzIjoiUElOIHByb2ZpbHUiLCJlbiI6IlByb2ZpbGUgUElOIn0sImhlbHAiOnsiY3MiOiJKZW4gcHJvIHByb2ZpbCBjaHLDoW7Em27DvSBQSU5lbS4iLCJlbiI6Ik9ubHkgZm9yIGEgUElOLXByb3RlY3RlZCBwcm9maWxlLiJ9fSx7ImtleSI6ImJyb3dzZS1ncm91cHMiLCJlbnYiOiJPTkVQTEFZX0JST1dTRV9HUk9VUFMiLCJ0eXBlIjoiY2hvaWNlIiwiZGVmYXVsdCI6IjIiLCJwYWdlIjoidm9kIiwibGFiZWwiOnsiY3MiOiJOYWLDrWRrYSBuYSDDunZvZG7DrSBzdHLDoW5jZSIsImVuIjoiSG9tZSBwYWdlIG9mZmVyIn0sImhlbHAiOnsiY3MiOiJLb2xpayBwcnZuw61jaCBzZWtjw60gbmFiw61ka3kgT25lcGxheSAoUG/FmWFkeSwgRmlsbXksIOKApikgc2UgbmHEjXRlLCBrZHnFviB2IGthdGVnb3Jpw61jaCBuw63FvmUgxb7DoWRuw6EgbmVuw60gemFwbnV0w6EuIiwiZW4iOiJIb3cgbWFueSBvZiB0aGUgZmlyc3QgT25lcGxheSBtZW51IHNlY3Rpb25zIChTaG93cywgTW92aWVzLCDigKYpIGFyZSBsb2FkZWQgd2hlbiBubyBjYXRlZ29yeSBiZWxvdyBpcyBlbmFibGVkLiJ9LCJvcHRpb25zIjpbeyJ2YWx1ZSI6IjEiLCJsYWJlbCI6eyJjcyI6IjEgc2t1cGluYSIsImVuIjoiMSBncm91cCJ9LCJoZWxwIjp7ImNzIjoiTmVqcnljaGxlasWhw60iLCJlbiI6IkZhc3Rlc3QifX0seyJ2YWx1ZSI6IjIiLCJsYWJlbCI6eyJjcyI6IjIgc2t1cGlueSIsImVuIjoiMiBncm91cHMifX0seyJ2YWx1ZSI6IjQiLCJsYWJlbCI6eyJjcyI6IjQgc2t1cGlueSIsImVuIjoiNCBncm91cHMifX0seyJ2YWx1ZSI6IjYiLCJsYWJlbCI6eyJjcyI6IjYgc2t1cGluIiwiZW4iOiI2IGdyb3VwcyJ9LCJoZWxwIjp7ImNzIjoiTmVqdsOtYyB0aXR1bMWvLCBwb21hbGVqxaHDrSBuYcSNdGVuw60iLCJlbiI6Ik1vc3QgdGl0bGVzLCBzbG93ZXIgbG9hZGluZyJ9fV19LHsia2V5IjoiYWR1bHQiLCJlbnYiOiJPTkVQTEFZX0FEVUxUIiwidHlwZSI6ImJvb2xlYW4iLCJkZWZhdWx0IjoiZmFsc2UiLCJwYWdlIjoibGl2ZSIsImxhYmVsIjp7ImNzIjoiU3RhbmljZSBwcm8gZG9zcMSbbMOpIiwiZW4iOiJBZHVsdCBjaGFubmVscyJ9LCJoZWxwIjp7ImNzIjoiTmFiw616ZXQgaSBzdGFuaWNlLCBrdGVyw6kgT25lcGxheSBvem5hxI11amUgamFrbyBvYnNhaCBwcm8gZG9zcMSbbMOpLiBQbyB6bcSbbsSbIG5hxI10xJt0ZSBzdGFuaWNlIHpub3Z1LiIsImVuIjoiQWxzbyBvZmZlciBjaGFubmVscyBPbmVwbGF5IG1hcmtzIGFzIGFkdWx0IGNvbnRlbnQuIFJlbG9hZCBjaGFubmVscyBhZnRlciBjaGFuZ2luZyB0aGlzLiJ9fV0sInBhZ2VzIjpbeyJpZCI6ImFjY291bnQiLCJpY29uIjoia2V5IiwibGFiZWwiOnsiY3MiOiLDmsSNZXQiLCJlbiI6IkFjY291bnQifSwiaGVscCI6eyJjcyI6IlDFmWlobMOhxaFlbsOtIGsgw7rEjXR1IE9uZXBsYXkgYSB2w71ixJtyIHByb2ZpbHUuIiwiZW4iOiJPbmVwbGF5IGFjY291bnQgc2lnbi1pbiBhbmQgcHJvZmlsZSBjaG9pY2UuIn19LHsiaWQiOiJ2b2QiLCJpY29uIjoiZmlsbSIsImxhYmVsIjp7ImNzIjoiVmlkZW90w6lrYSIsImVuIjoiVmlkZW8gbGlicmFyeSJ9LCJoZWxwIjp7ImNzIjoiRmlsbXksIHBvxZlhZHkgYSBkYWzFocOtIHNla2NlIHogT25lcGxheS4gWmFwbnV0w6kgc2VrY2UgdXLEjXVqw60gw7p2b2Ruw60gc3Ryw6Fua3UgdmlkZW90w6lreS4iLCJlbiI6Ik1vdmllcywgc2hvd3MgYW5kIG90aGVyIE9uZXBsYXkgc2VjdGlvbnMuIFRoZSBlbmFibGVkIHNlY3Rpb25zIG1ha2UgdXAgdGhlIHZpZGVvIGxpYnJhcnkgaG9tZSBwYWdlLiJ9LCJ3aWRnZXRzIjpbInZvZC1jYXRlZ29yaWVzIl19LHsiaWQiOiJsaXZlIiwiaWNvbiI6InR2IiwibGFiZWwiOnsiY3MiOiLFvWl2w6EgVFYiLCJlbiI6IkxpdmUgVFYifSwiaGVscCI6eyJjcyI6IlN0YW5pY2UgeiBwxZllZHBsYXRuw6lobywgc2t1cGlueSBrYW7DoWzFryBhIHByb2dyYW0uIiwiZW4iOiJDaGFubmVscyBmcm9tIHlvdXIgc3Vic2NyaXB0aW9uLCBjaGFubmVsIGdyb3VwcyBhbmQgVFYgZ3VpZGUuIn0sIndpZGdldHMiOlsibGl2ZS1jYXRlZ29yaWVzIiwibGl2ZS1zdHJlYW0iXX1dLCJlcGlzb2RlT3JkZXIiOnRydWUsImxpdmVHdWlkZSI6dHJ1ZSwibGl2ZURhc2giOnRydWUsInVybCI6Imh0dHBzOi8va2x1Y29uLmdpdGh1Yi5pby9sdW1hZnJhbWUtYWRkb25zL3YxL2V4dGVuc2lvbnMvb25lcGxheS8wLjUuMS9sdW1hZnJhbWUtYWRkb24tb25lcGxheS0wLjUuMS56aXAiLCJzaGEyNTYiOiJkMDdiOGI4MzQ1NjQxMWE3ZWY4Y2I2MGEyZmMzZDZhY2FiZDAzMWY0ZDY5MTZmNGIyZTI5YjVmZDFiNWU3OGQ4In0=",
+        "signature": "+zVL57ObzXXhBS6SElWr6LgpXXldqJHiAUE95jEA2R3rzKUvH2c9sNGfCxlWeBxKA1nc1/uEOaU4FkdqxRw+CA=="
+      },
+      "changelog": [
+        {
+          "version": "0.5.1",
+          "date": "2026-12-14",
+          "changes": {
+            "cs": [
+              "Řada seriálu se načte celá i po krátkém výpadku Oneplay, další díly se načítají rychleji"
+            ],
+            "en": [
+              "A season loads completely even after a brief Oneplay outage, and more episodes load faster"
+            ]
+          }
+        },
+        {
+          "version": "0.5.0",
+          "date": "2026-12-13",
+          "changes": {
+            "cs": [
+              "Živá TV s titulky a audio popisem (přes DASH)."
+            ],
+            "en": [
+              "Live TV with subtitles and audio description (via DASH)."
+            ]
+          }
+        },
+        {
+          "version": "0.4.2",
+          "date": "2026-12-13",
+          "changes": {
+            "cs": [
+              "Oprava přihlášení k profilu Oneplay po změně jejich rozhraní."
+            ],
+            "en": [
+              "Fixed Oneplay profile sign-in after their API change."
+            ]
+          }
+        },
+        {
+          "version": "0.4.1",
+          "date": "2026-12-13",
+          "changes": {
+            "cs": [
+              "Oprava: Oneplay přestalo přijímat starší verzi doplňku (živá TV, videotéka i vyhledávání hlásily chybu)."
+            ],
+            "en": [
+              "Fix: Oneplay stopped accepting the older add-on version (live TV, video library and search failed)."
+            ]
+          }
+        },
+        {
+          "version": "0.4.0",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Výběr sekcí videotéky (Pořady, Filmy, Sport, Zprávy, Děti…) na stránce Videotéka",
+              "Úvodní stránka videotéky znovu nabízí i pořady a seriály"
+            ],
+            "en": [
+              "Choose video library sections (Shows, Movies, Sport, News, Kids…) on the Video library page",
+              "The video library home page includes shows and series again"
+            ]
+          }
+        },
+        {
+          "version": "0.3.0",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Vlastní stránky nastavení: Účet, Videotéka, Živá TV",
+              "Nastavení nabídky na úvodní stránce videotéky",
+              "Volitelné stanice pro dospělé"
+            ],
+            "en": [
+              "Own settings pages: Account, Video library, Live TV",
+              "Video library home page offer setting",
+              "Optional adult channels"
+            ]
+          }
+        },
+        {
+          "version": "0.2.2",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Živá TV v nejvyšší kvalitě (až 1080p)"
+            ],
+            "en": [
+              "Live TV in the highest quality (up to 1080p)"
+            ]
+          }
+        },
+        {
+          "version": "0.2.1",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Oprava spuštění živé stanice"
+            ],
+            "en": [
+              "Fixed starting a live channel"
+            ]
+          }
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Živá TV: stanice z předplatného, skupiny kanálů jako kategorie a program pořadů",
+              "Stream živé TV HLS bez DRM, přehrávání přes Lumaframe Server"
+            ],
+            "en": [
+              "Live TV: channels from your subscription, channel groups as categories and a TV guide",
+              "Live TV streams in HLS without DRM, played through Lumaframe Server"
+            ]
+          }
+        },
+        {
+          "version": "0.1.8",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Díly od nejnovějšího řadí přímo Oneplay (rychlejší načítání)."
+            ],
+            "en": [
+              "Oneplay orders episodes newest first itself (faster loading)."
+            ]
+          }
+        },
+        {
+          "version": "0.1.7",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Všechny řady seriálu ze sekce Celé díly (dřív jen řady z Vysílané v TV).",
+              "Díly lze řadit od nejnovějšího."
+            ],
+            "en": [
+              "All seasons from the Full episodes section (previously only seasons aired on TV).",
+              "Episodes can be ordered newest first."
+            ]
+          }
+        },
+        {
+          "version": "0.1.6",
+          "date": "2026-11-23",
+          "changes": {
+            "cs": [
+              "Po zneplatnění přihlášení u Oneplay (vypršení, přihlášení jinde) se doplněk sám přihlásí znovu místo chyby při procházení a hledání"
+            ],
+            "en": [
+              "When Oneplay invalidates the login (expiry, login elsewhere) the add-on signs in again instead of failing to browse and search"
+            ]
+          }
+        },
+        {
+          "version": "0.1.5",
+          "date": "2026-11-22",
+          "changes": {
+            "cs": [
+              "Logo poskytovatele v balíčku doplňku"
+            ],
+            "en": [
+              "Provider logo in the add-on package"
+            ]
+          }
+        },
+        {
+          "version": "0.1.4",
+          "date": "2026-11-21",
+          "changes": {
+            "cs": [
+              "Zobrazuje celé logo, umožňuje načítat další epizody a rozlišuje běžné chyby Oneplay."
+            ],
+            "en": [
+              "Shows uncropped logos, supports episode pagination and reports common Oneplay errors."
+            ]
+          }
+        },
+        {
+          "version": "0.1.3",
+          "date": "2026-11-21",
+          "changes": {
+            "cs": [
+              "Předává konkrétní důvod, když Oneplay dosáhne limitu souběžného sledování."
+            ],
+            "en": [
+              "Reports when Oneplay reaches its concurrent streaming limit."
+            ]
+          }
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-11-21",
+          "changes": {
+            "cs": [
+              "Předává obálky, metadata detailu, obsazení a výběr řad seriálů."
+            ],
+            "en": [
+              "Adds poster artwork, title details, cast and season selection."
+            ]
+          }
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-11-21",
+          "changes": {
+            "cs": [
+              "Výchozí nabídka VOD, lepší načítání dílů a opravy přehrávání."
+            ],
+            "en": [
+              "Video library landing, improved episode listing and playback fixes."
+            ]
+          }
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-11-21",
+          "changes": {
+            "cs": [
+              "Samostatný doplněk videotéky Oneplay s vyhledáváním, díly a předáním streamu přehrávači."
+            ],
+            "en": [
+              "Standalone Oneplay add-on with search, series episodes and playback information."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "primaplus",
+      "name": "Prima+",
+      "version": "0.2.0",
+      "author": "Ondřej Klučka",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://forgejo.klucon.cz/lumaframe/lumaframe-addon-primaplus",
+      "icon": "film",
+      "description": {
+        "cs": "Videotéka Prima+ s filmy, seriály, díly a přehráváním v Lumaframe.",
+        "en": "Prima+ films, series, episodes and playback in Lumaframe."
+      },
+      "points": [
+        "video-on-demand"
+      ],
+      "libraryTypes": [],
+      "domains": [
+        "a.iprima.cz",
+        "ucet.iprima.cz",
+        "auth.iprima.cz",
+        "gateway-api.prod.iprima.cz",
+        "api.play-backend.iprima.cz",
+        "www.iprima.cz",
+        "d31b9s05ygj54s.cloudfront.net"
+      ],
+      "package": {
+        "url": "https://klucon.github.io/lumaframe-addons/v1/extensions/primaplus/0.2.0/lumaframe-addon-primaplus-0.2.0.zip",
+        "sha256": "f3cf934491b1cded48f6e74dbd2a1cccf99ef2bf8e143b85466ba434293ed077",
+        "keyId": "lumaframe-2026",
+        "descriptor": "eyJpZCI6InByaW1hcGx1cyIsIm5hbWUiOiJQcmltYSsiLCJ2ZXJzaW9uIjoiMC4yLjAiLCJhdXRob3IiOiJPbmTFmWVqIEtsdcSNa2EiLCJsaWNlbnNlIjoiQUdQTC0zLjAtb3ItbGF0ZXIiLCJob21lcGFnZSI6Imh0dHBzOi8vZm9yZ2Vqby5rbHVjb24uY3ovbHVtYWZyYW1lL2x1bWFmcmFtZS1hZGRvbi1wcmltYXBsdXMiLCJpY29uIjoiZmlsbSIsImRlc2NyaXB0aW9uIjp7ImNzIjoiVmlkZW90w6lrYSBQcmltYSsgcyBmaWxteSwgc2VyacOhbHksIGTDrWx5IGEgcMWZZWhyw6F2w6Fuw61tIHYgTHVtYWZyYW1lLiIsImVuIjoiUHJpbWErIGZpbG1zLCBzZXJpZXMsIGVwaXNvZGVzIGFuZCBwbGF5YmFjayBpbiBMdW1hZnJhbWUuIn0sInBvaW50cyI6WyJ2aWRlby1vbi1kZW1hbmQiXSwibGlicmFyeVR5cGVzIjpbXSwiZG9tYWlucyI6WyJhLmlwcmltYS5jeiIsInVjZXQuaXByaW1hLmN6IiwiYXV0aC5pcHJpbWEuY3oiLCJnYXRld2F5LWFwaS5wcm9kLmlwcmltYS5jeiIsImFwaS5wbGF5LWJhY2tlbmQuaXByaW1hLmN6Iiwid3d3LmlwcmltYS5jeiIsImQzMWI5czA1eWdqNTRzLmNsb3VkZnJvbnQubmV0Il0sImFwaVZlcnNpb24iOjEsInJ1bnRpbWUiOnsibWFpbkNsYXNzIjoiY3oua2x1Y29uLmx1bWFmcmFtZS5hZGRvbi5wcmltYXBsdXMuTWFpbkt0IiwiZW52UHJlZml4IjoiUFJJTUFQTFVTIiwidG9rZW5FbnYiOiJQUklNQVBMVVNfQURET05fVE9LRU4iLCJiaW5kRW52IjoiUFJJTUFQTFVTX0JJTkQiLCJwb3J0RW52IjoiUFJJTUFQTFVTX1BPUlQifSwic2V0dGluZ3MiOlt7ImtleSI6ImVtYWlsIiwiZW52IjoiUFJJTUFQTFVTX0VNQUlMIiwidHlwZSI6InNlY3JldCIsInJlcXVpcmVkIjp0cnVlLCJwYWdlIjoiYWNjb3VudCIsImxhYmVsIjp7ImNzIjoiRS1tYWlsIFByaW1hKyIsImVuIjoiUHJpbWErIGVtYWlsIn19LHsia2V5IjoicGFzc3dvcmQiLCJlbnYiOiJQUklNQVBMVVNfUEFTU1dPUkQiLCJ0eXBlIjoic2VjcmV0IiwicmVxdWlyZWQiOnRydWUsInBhZ2UiOiJhY2NvdW50IiwibGFiZWwiOnsiY3MiOiJIZXNsbyBQcmltYSsiLCJlbiI6IlByaW1hKyBwYXNzd29yZCJ9fSx7ImtleSI6InByb2ZpbGUiLCJlbnYiOiJQUklNQVBMVVNfUFJPRklMRSIsInR5cGUiOiJ0ZXh0IiwicGFnZSI6ImFjY291bnQiLCJsYWJlbCI6eyJjcyI6IlByb2ZpbCBQcmltYSsiLCJlbiI6IlByaW1hKyBwcm9maWxlIn0sImhlbHAiOnsiY3MiOiJQxZllc27DvSBuw6F6ZXYgcHJvZmlsdTsgcHLDoXpkbsOpID0gcHJ2bsOtIHByb2ZpbC4iLCJlbiI6IkV4YWN0IHByb2ZpbGUgbmFtZTsgZW1wdHkgPSBmaXJzdCBwcm9maWxlLiJ9fSx7ImtleSI6Imluc3RhbGxhdGlvbiIsImVudiI6IlBSSU1BUExVU19JTlNUQUxMQVRJT04iLCJ0eXBlIjoidGV4dCIsInBhZ2UiOiJhY2NvdW50IiwibGFiZWwiOnsiY3MiOiJOw6F6ZXYgemHFmcOtemVuw60iLCJlbiI6IkRldmljZSBuYW1lIn0sImhlbHAiOnsiY3MiOiJKYWsgc2Ugc2VydmVyIHVrw6HFvmUgdiBzZXpuYW11IHphxZnDrXplbsOtIMO6xI10dSBQcmltYSsuIiwiZW4iOiJIb3cgdGhlIHNlcnZlciBhcHBlYXJzIGluIHlvdXIgUHJpbWErIGRldmljZSBsaXN0LiJ9fSx7ImtleSI6ImJyb3dzZS1jb250ZW50IiwiZW52IjoiUFJJTUFQTFVTX0JST1dTRV9DT05URU5UIiwidHlwZSI6ImNob2ljZSIsImRlZmF1bHQiOiJhbGwiLCJwYWdlIjoidm9kIiwibGFiZWwiOnsiY3MiOiLDmnZvZG7DrSBzdHLDoW5rYSB2aWRlb3TDqWt5IiwiZW4iOiJWaWRlbyBsaWJyYXJ5IGhvbWUgcGFnZSJ9LCJoZWxwIjp7ImNzIjoiQ28geiBQcmltYSsgbmFiw616ZXQgbmEgw7p2b2Ruw60gc3Ryw6FuY2U7IGhsZWTDoW7DrSBuYWpkZSB2xb5keSB2xaFlLiIsImVuIjoiV2hhdCBQcmltYSsgb2ZmZXJzIG9uIHRoZSBob21lIHBhZ2U7IHNlYXJjaCBhbHdheXMgZmluZHMgZXZlcnl0aGluZy4ifSwib3B0aW9ucyI6W3sidmFsdWUiOiJhbGwiLCJsYWJlbCI6eyJjcyI6IkZpbG15IGkgc2VyacOhbHkiLCJlbiI6Ik1vdmllcyBhbmQgc2VyaWVzIn19LHsidmFsdWUiOiJmaWxtcyIsImxhYmVsIjp7ImNzIjoiSmVuIGZpbG15IiwiZW4iOiJNb3ZpZXMgb25seSJ9fSx7InZhbHVlIjoic2VyaWVzIiwibGFiZWwiOnsiY3MiOiJKZW4gc2VyacOhbHkiLCJlbiI6IlNlcmllcyBvbmx5In19XX0seyJrZXkiOiJicm93c2Utc2l6ZSIsImVudiI6IlBSSU1BUExVU19CUk9XU0VfU0laRSIsInR5cGUiOiJjaG9pY2UiLCJkZWZhdWx0IjoiNTAiLCJwYWdlIjoidm9kIiwibGFiZWwiOnsiY3MiOiJQb8SNZXQgdGl0dWzFryIsImVuIjoiTnVtYmVyIG9mIHRpdGxlcyJ9LCJoZWxwIjp7ImNzIjoiS29saWsgZmlsbcWvIGEga29saWsgc2VyacOhbMWvIHVrw6F6YXQgbmEgw7p2b2Ruw60gc3Ryw6FuY2UuIiwiZW4iOiJIb3cgbWFueSBtb3ZpZXMgYW5kIHNlcmllcyB0byBzaG93IG9uIHRoZSBob21lIHBhZ2UuIn0sIm9wdGlvbnMiOlt7InZhbHVlIjoiMjAiLCJsYWJlbCI6eyJjcyI6IjIwIiwiZW4iOiIyMCJ9fSx7InZhbHVlIjoiNTAiLCJsYWJlbCI6eyJjcyI6IjUwIiwiZW4iOiI1MCJ9fV19LHsia2V5Ijoic2VhcmNoLWxvY2tlZCIsImVudiI6IlBSSU1BUExVU19TRUFSQ0hfTE9DS0VEIiwidHlwZSI6ImJvb2xlYW4iLCJkZWZhdWx0IjoidHJ1ZSIsInBhZ2UiOiJ2b2QiLCJsYWJlbCI6eyJjcyI6IkhsZWRhdCBpIHYgb2JzYWh1IHZ5xaHFocOtaG8gdGFyaWZ1IiwiZW4iOiJTZWFyY2ggaGlnaGVyLXBsYW4gY29udGVudCB0b28ifSwiaGVscCI6eyJjcyI6IlbDvXNsZWRreSBobGVkw6Fuw60gdWvDocW+b3UgaSB0aXR1bHksIGt0ZXLDqSB2w6HFoSB0YXJpZiBuZW9kZW15a8OhIChzZSB6w6Fta2VtKS4iLCJlbiI6IlNlYXJjaCByZXN1bHRzIGFsc28gc2hvdyB0aXRsZXMgeW91ciBwbGFuIGRvZXMgbm90IHVubG9jayAobG9ja2VkKS4ifX1dLCJ2YXN0QWRzIjp0cnVlLCJwYWdlcyI6W3siaWQiOiJhY2NvdW50IiwiaWNvbiI6ImtleSIsImxhYmVsIjp7ImNzIjoiw5rEjWV0IiwiZW4iOiJBY2NvdW50In0sImhlbHAiOnsiY3MiOiJQxZlpaGzDocWhZW7DrSBrIMO6xI10dSBQcmltYSsgYSB2w71ixJtyIHByb2ZpbHUuIiwiZW4iOiJQcmltYSsgYWNjb3VudCBzaWduLWluIGFuZCBwcm9maWxlIGNob2ljZS4ifX0seyJpZCI6InZvZCIsImljb24iOiJmaWxtIiwibGFiZWwiOnsiY3MiOiJWaWRlb3TDqWthIiwiZW4iOiJWaWRlbyBsaWJyYXJ5In0sImhlbHAiOnsiY3MiOiJGaWxteSBhIHNlcmnDoWx5IHogUHJpbWErIHBvZGxlIHRhcmlmdSDDusSNdHUuIiwiZW4iOiJNb3ZpZXMgYW5kIHNlcmllcyBmcm9tIFByaW1hKyBhY2NvcmRpbmcgdG8geW91ciBwbGFuLiJ9fV0sInVybCI6Imh0dHBzOi8va2x1Y29uLmdpdGh1Yi5pby9sdW1hZnJhbWUtYWRkb25zL3YxL2V4dGVuc2lvbnMvcHJpbWFwbHVzLzAuMi4wL2x1bWFmcmFtZS1hZGRvbi1wcmltYXBsdXMtMC4yLjAuemlwIiwic2hhMjU2IjoiZjNjZjkzNDQ5MWIxY2RlZDQ4ZjZlNzRkYmQyYTFjY2NmOTllZjJiZjhlMTQzYjg1NDY2YmE0MzQyOTNlZDA3NyJ9",
+        "signature": "2PkCkKWOnODSTJfwjPKGWAe+dX7cDugxSj4SMPlmAMN3NoSRNdIioX7AoxmBiJ7p2qQ8tGIYebnuGLZkxMTlAA=="
+      },
+      "changelog": [
+        {
+          "version": "0.2.0",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Vlastní stránky nastavení: Účet, Videotéka",
+              "Nastavení úvodní stránky videotéky a hledání v obsahu vyššího tarifu"
+            ],
+            "en": [
+              "Own settings pages: Account, Video library",
+              "Video library home page and higher-plan search settings"
+            ]
+          }
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-11-22",
+          "changes": {
+            "cs": [
+              "Logo poskytovatele v balíčku doplňku"
+            ],
+            "en": [
+              "Provider logo in the add-on package"
+            ]
+          }
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-11-22",
+          "changes": {
+            "cs": [
+              "Vyhledávání ukazuje i tituly vyššího tarifu se zámkem (např. jen Prima+ Premium)",
+              "Odolnější přehrávání s reklamami (vyžaduje Lumaframe Server z 22. 11. 2026)"
+            ],
+            "en": [
+              "Search also shows higher-tier titles with a lock (e.g. Prima+ Premium only)",
+              "More robust playback with ads (requires Lumaframe Server from 22 Nov 2026)"
+            ]
+          }
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-11-21",
+          "changes": {
+            "cs": [
+              "První verze: katalog, vyhledávání, detail, díly, přehrávání (Prima+ FREE s reklamami)"
+            ],
+            "en": [
+              "First version: catalogue, search, detail, episodes, playback (Prima+ FREE with ads)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ivysilani",
+      "name": "iVysílání",
+      "version": "0.2.1",
+      "author": "Ondřej Klučka",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://forgejo.klucon.cz/lumaframe/lumaframe-addon-ivysilani",
+      "icon": "film",
+      "description": {
+        "cs": "Pořady iVysílání České televize ve videotéce Lumaframe (filmy, seriály, pořady s díly, vyhledávání) a živé vysílání kanálů ČT v Živé TV – bez přihlášení.",
+        "en": "Czech Television iVysílání programmes in the Lumaframe video library (films, series, shows with episodes, search) and live ČT channels in Live TV – without sign-in."
+      },
+      "points": [
+        "video-on-demand",
+        "live-tv"
+      ],
+      "libraryTypes": [],
+      "domains": [
+        "api.ceskatelevize.cz",
+        "ctfs.ceskatelevize.cz",
+        "ivys-nw-cdn.o2tv.cz",
+        "o2-tv.cz"
+      ],
+      "package": {
+        "url": "https://klucon.github.io/lumaframe-addons/v1/extensions/ivysilani/0.2.1/lumaframe-addon-ivysilani-0.2.1.zip",
+        "sha256": "67a93187b4c58a3422f4c37496973e5de04ab424141c08c074ecbb77389656cf",
+        "keyId": "lumaframe-2026",
+        "descriptor": "eyJpZCI6Iml2eXNpbGFuaSIsIm5hbWUiOiJpVnlzw61sw6Fuw60iLCJ2ZXJzaW9uIjoiMC4yLjEiLCJhdXRob3IiOiJPbmTFmWVqIEtsdcSNa2EiLCJsaWNlbnNlIjoiQUdQTC0zLjAtb3ItbGF0ZXIiLCJob21lcGFnZSI6Imh0dHBzOi8vZm9yZ2Vqby5rbHVjb24uY3ovbHVtYWZyYW1lL2x1bWFmcmFtZS1hZGRvbi1pdnlzaWxhbmkiLCJpY29uIjoiZmlsbSIsImRlc2NyaXB0aW9uIjp7ImNzIjoiUG/FmWFkeSBpVnlzw61sw6Fuw60gxIxlc2vDqSB0ZWxldml6ZSB2ZSB2aWRlb3TDqWNlIEx1bWFmcmFtZSAoZmlsbXksIHNlcmnDoWx5LCBwb8WZYWR5IHMgZMOtbHksIHZ5aGxlZMOhdsOhbsOtKSBhIMW+aXbDqSB2eXPDrWzDoW7DrSBrYW7DoWzFryDEjFQgdiDFvWl2w6kgVFYg4oCTIGJleiBwxZlpaGzDocWhZW7DrS4iLCJlbiI6IkN6ZWNoIFRlbGV2aXNpb24gaVZ5c8OtbMOhbsOtIHByb2dyYW1tZXMgaW4gdGhlIEx1bWFmcmFtZSB2aWRlbyBsaWJyYXJ5IChmaWxtcywgc2VyaWVzLCBzaG93cyB3aXRoIGVwaXNvZGVzLCBzZWFyY2gpIGFuZCBsaXZlIMSMVCBjaGFubmVscyBpbiBMaXZlIFRWIOKAkyB3aXRob3V0IHNpZ24taW4uIn0sInBvaW50cyI6WyJ2aWRlby1vbi1kZW1hbmQiLCJsaXZlLXR2Il0sImxpYnJhcnlUeXBlcyI6W10sImRvbWFpbnMiOlsiYXBpLmNlc2thdGVsZXZpemUuY3oiLCJjdGZzLmNlc2thdGVsZXZpemUuY3oiLCJpdnlzLW53LWNkbi5vMnR2LmN6IiwibzItdHYuY3oiXSwiYXBpVmVyc2lvbiI6MiwicnVudGltZSI6eyJtYWluQ2xhc3MiOiJjei5rbHVjb24ubHVtYWZyYW1lLmFkZG9uLml2eXNpbGFuaS5NYWluS3QiLCJlbnZQcmVmaXgiOiJJVllTSUxBTkkiLCJ0b2tlbkVudiI6IklWWVNJTEFOSV9BRERPTl9UT0tFTiIsImJpbmRFbnYiOiJJVllTSUxBTklfQklORCIsInBvcnRFbnYiOiJJVllTSUxBTklfUE9SVCJ9LCJzZXR0aW5ncyI6W3sia2V5IjoiYnJvd3NlLWNvbnRlbnQiLCJlbnYiOiJJVllTSUxBTklfQlJPV1NFX0NPTlRFTlQiLCJ0eXBlIjoiY2hvaWNlIiwiZGVmYXVsdCI6ImFsbCIsInBhZ2UiOiJ2b2QiLCJsYWJlbCI6eyJjcyI6IsOadm9kbsOtIHN0csOhbmthIHZpZGVvdMOpa3kiLCJlbiI6IlZpZGVvIGxpYnJhcnkgaG9tZSBwYWdlIn0sImhlbHAiOnsiY3MiOiJDbyB6IGlWeXPDrWzDoW7DrSBuYWLDrXpldCBuYSDDunZvZG7DrSBzdHLDoW5jZTsgaGxlZMOhbsOtIG5hamRlIHbFvmR5IHbFoWUuIiwiZW4iOiJXaGF0IGlWeXPDrWzDoW7DrSBvZmZlcnMgb24gdGhlIGhvbWUgcGFnZTsgc2VhcmNoIGFsd2F5cyBmaW5kcyBldmVyeXRoaW5nLiJ9LCJvcHRpb25zIjpbeyJ2YWx1ZSI6ImFsbCIsImxhYmVsIjp7ImNzIjoiRmlsbXkgaSBzZXJpw6FseSIsImVuIjoiTW92aWVzIGFuZCBzZXJpZXMifX0seyJ2YWx1ZSI6ImZpbG1zIiwibGFiZWwiOnsiY3MiOiJKZW4gZmlsbXkiLCJlbiI6Ik1vdmllcyBvbmx5In19LHsidmFsdWUiOiJzZXJpZXMiLCJsYWJlbCI6eyJjcyI6IkplbiBzZXJpw6FseSBhIHBvxZlhZHkiLCJlbiI6IlNlcmllcyBhbmQgc2hvd3Mgb25seSJ9fV19LHsia2V5IjoiYnJvd3NlLXNpemUiLCJlbnYiOiJJVllTSUxBTklfQlJPV1NFX1NJWkUiLCJ0eXBlIjoiY2hvaWNlIiwiZGVmYXVsdCI6IjQwIiwicGFnZSI6InZvZCIsImxhYmVsIjp7ImNzIjoiUG/EjWV0IHRpdHVsxa8iLCJlbiI6Ik51bWJlciBvZiB0aXRsZXMifSwiaGVscCI6eyJjcyI6IktvbGlrIHRpdHVsxa8geiBrYcW+ZMOpIGthdGVnb3JpZSBuYcSNw61zdCBuYSDDunZvZG7DrSBzdHLDoW5rdS4iLCJlbiI6IkhvdyBtYW55IHRpdGxlcyBwZXIgY2F0ZWdvcnkgdG8gbG9hZCBvbiB0aGUgaG9tZSBwYWdlLiJ9LCJvcHRpb25zIjpbeyJ2YWx1ZSI6IjIwIiwibGFiZWwiOnsiY3MiOiIyMCIsImVuIjoiMjAifSwiaGVscCI6eyJjcyI6Ik5lanJ5Y2hsZWrFocOtIiwiZW4iOiJGYXN0ZXN0In19LHsidmFsdWUiOiI0MCIsImxhYmVsIjp7ImNzIjoiNDAiLCJlbiI6IjQwIn19LHsidmFsdWUiOiIxMDAiLCJsYWJlbCI6eyJjcyI6IjEwMCIsImVuIjoiMTAwIn0sImhlbHAiOnsiY3MiOiJQb21hbGVqxaHDrSBuYcSNdGVuw60iLCJlbiI6IlNsb3dlciBsb2FkaW5nIn19XX1dLCJwYWdlcyI6W3siaWQiOiJ2b2QiLCJpY29uIjoiZmlsbSIsImxhYmVsIjp7ImNzIjoiVmlkZW90w6lrYSIsImVuIjoiVmlkZW8gbGlicmFyeSJ9LCJoZWxwIjp7ImNzIjoiRmlsbXkgYSBzZXJpw6FseSB6IGlWeXPDrWzDoW7DrSDEjGVza8OpIHRlbGV2aXplLCBiZXogcMWZaWhsw6HFoWVuw60uIiwiZW4iOiJNb3ZpZXMgYW5kIHNlcmllcyBmcm9tIEN6ZWNoIFRlbGV2aXNpb24ncyBpVnlzw61sw6Fuw60sIG5vIHNpZ24taW4gbmVlZGVkLiJ9fSx7ImlkIjoibGl2ZSIsImljb24iOiJ0diIsImxhYmVsIjp7ImNzIjoixb1pdsOhIFRWIiwiZW4iOiJMaXZlIFRWIn0sImhlbHAiOnsiY3MiOiLFvWl2w6kgdnlzw61sw6Fuw60gc3RhbmljIMSMVC4gUHJvZ3JhbSBkb2TDoXZhasOtIG9zdGF0bsOtIHpkcm9qZSBzZSBzdGVqbm91IHN0YW5pY8OtLiIsImVuIjoiTGl2ZSBicm9hZGNhc3Qgb2YgxIxUIGNoYW5uZWxzLiBUaGUgZ3VpZGUgY29tZXMgZnJvbSBvdGhlciBzb3VyY2VzIHdpdGggdGhlIHNhbWUgY2hhbm5lbC4ifSwid2lkZ2V0cyI6WyJsaXZlLWNhdGVnb3JpZXMiLCJsaXZlLXN0cmVhbSJdfV0sInB1YmxpY1N0cmVhbXMiOnRydWUsInVybCI6Imh0dHBzOi8va2x1Y29uLmdpdGh1Yi5pby9sdW1hZnJhbWUtYWRkb25zL3YxL2V4dGVuc2lvbnMvaXZ5c2lsYW5pLzAuMi4xL2x1bWFmcmFtZS1hZGRvbi1pdnlzaWxhbmktMC4yLjEuemlwIiwic2hhMjU2IjoiNjdhOTMxODdiNGM1OGEzNDIyZjRjMzc0OTY5NzNlNWRlMDRhYjQyNDE0MWMwOGMwNzRlY2JiNzczODk2NTZjZiJ9",
+        "signature": "ndfp56ol3sDLQUFQ4GzqykiU+QpZL8eh3vdl9ZV07y+Df/TjlcSy1uV7XGf9fJuXH6raT9utQyZtdU4Xa8AWCA=="
+      },
+      "changelog": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-14",
+          "changes": {
+            "cs": [
+              "Hledání výrazu kratšího než 3 znaky už nezapisuje chybu"
+            ],
+            "en": [
+              "Searching for fewer than 3 characters no longer logs an error"
+            ]
+          }
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Vlastní stránky nastavení: Videotéka, Živá TV",
+              "Nastavení úvodní stránky videotéky (filmy, seriály, počet titulů)"
+            ],
+            "en": [
+              "Own settings pages: Video library, Live TV",
+              "Video library home page settings (movies, series, number of titles)"
+            ]
+          }
+        },
+        {
+          "version": "0.1.4",
+          "date": "2026-12-06",
+          "changes": {
+            "cs": [
+              "Dotaz na program ČT už nekončí chybou: doplněk program nedodává, stanice ho převezmou ze sloučené stanice jiného poskytovatele."
+            ],
+            "en": [
+              "The ČT programme request no longer ends with an error: the add-on provides no guide, channels take it from a merged channel of another provider."
+            ]
+          }
+        },
+        {
+          "version": "0.1.3",
+          "date": "2026-11-22",
+          "changes": {
+            "cs": [
+              "Živé vysílání ČT v Živé TV (ČT1, ČT2, ČT24, ČT sport, ČT :D)"
+            ],
+            "en": [
+              "Live ČT channels in Live TV (ČT1, ČT2, ČT24, ČT sport, ČT :D)"
+            ]
+          }
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-11-22",
+          "changes": {
+            "cs": [
+              "Logo poskytovatele v balíčku doplňku"
+            ],
+            "en": [
+              "Provider logo in the add-on package"
+            ]
+          }
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-11-22",
+          "changes": {
+            "cs": [
+              "Oprava: přístup k API České televize ze sandboxu doplňků"
+            ],
+            "en": [
+              "Fix: access to the Czech Television API from the add-on sandbox"
+            ]
+          }
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-11-22",
+          "changes": {
+            "cs": [
+              "První verze: katalog filmů a seriálů, vyhledávání, díly, přehrávání (DASH bez DRM)"
+            ],
+            "en": [
+              "First version: films and series catalogue, search, episodes, playback (DASH without DRM)"
+            ]
+          }
+        }
+      ],
+      "publicStreams": true
+    },
+    {
+      "id": "xtreamcodes",
+      "name": "Xtream Codes (IPTV)",
+      "version": "0.3.1",
+      "author": "Ondřej Klučka",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://forgejo.klucon.cz/lumaframe/lumaframe-addon-xtreamcodes",
+      "icon": "tv",
+      "description": {
+        "cs": "Živá TV a videotéka z vlastního předplatného IPTV s rozhraním Xtream Codes: kategorie, stanice, program, filmy a seriály, přehrávání přes Lumaframe.",
+        "en": "Live TV and video on demand from your own IPTV subscription with the Xtream Codes API: categories, channels, programme guide, movies and series, playback through Lumaframe."
+      },
+      "points": [
+        "live-tv",
+        "video-on-demand"
+      ],
+      "libraryTypes": [],
+      "domains": [
+        "image.tmdb.org"
+      ],
+      "package": {
+        "url": "https://klucon.github.io/lumaframe-addons/v1/extensions/xtreamcodes/0.3.1/lumaframe-addon-xtreamcodes-0.3.1.zip",
+        "sha256": "a0a1054f37853d0fad3d16132c1a860f8818d3cd11b4b10597cbae831a5252c9",
+        "keyId": "lumaframe-2026",
+        "descriptor": "eyJpZCI6Inh0cmVhbWNvZGVzIiwibmFtZSI6Ilh0cmVhbSBDb2RlcyAoSVBUVikiLCJ2ZXJzaW9uIjoiMC4zLjEiLCJhdXRob3IiOiJPbmTFmWVqIEtsdcSNa2EiLCJsaWNlbnNlIjoiQUdQTC0zLjAtb3ItbGF0ZXIiLCJob21lcGFnZSI6Imh0dHBzOi8vZm9yZ2Vqby5rbHVjb24uY3ovbHVtYWZyYW1lL2x1bWFmcmFtZS1hZGRvbi14dHJlYW1jb2RlcyIsImljb24iOiJ0diIsImRlc2NyaXB0aW9uIjp7ImNzIjoixb1pdsOhIFRWIGEgdmlkZW90w6lrYSB6IHZsYXN0bsOtaG8gcMWZZWRwbGF0bsOpaG8gSVBUViBzIHJvemhyYW7DrW0gWHRyZWFtIENvZGVzOiBrYXRlZ29yaWUsIHN0YW5pY2UsIHByb2dyYW0sIGZpbG15IGEgc2VyacOhbHksIHDFmWVocsOhdsOhbsOtIHDFmWVzIEx1bWFmcmFtZS4iLCJlbiI6IkxpdmUgVFYgYW5kIHZpZGVvIG9uIGRlbWFuZCBmcm9tIHlvdXIgb3duIElQVFYgc3Vic2NyaXB0aW9uIHdpdGggdGhlIFh0cmVhbSBDb2RlcyBBUEk6IGNhdGVnb3JpZXMsIGNoYW5uZWxzLCBwcm9ncmFtbWUgZ3VpZGUsIG1vdmllcyBhbmQgc2VyaWVzLCBwbGF5YmFjayB0aHJvdWdoIEx1bWFmcmFtZS4ifSwicG9pbnRzIjpbImxpdmUtdHYiLCJ2aWRlby1vbi1kZW1hbmQiXSwibGlicmFyeVR5cGVzIjpbXSwiZG9tYWlucyI6WyJpbWFnZS50bWRiLm9yZyJdLCJhcGlWZXJzaW9uIjoyLCJydW50aW1lIjp7Im1haW5DbGFzcyI6ImN6LmtsdWNvbi5sdW1hZnJhbWUuYWRkb24ueHRyZWFtY29kZXMuTWFpbkt0IiwiZW52UHJlZml4IjoiWFRSRUFNIiwidG9rZW5FbnYiOiJYVFJFQU1fQURET05fVE9LRU4iLCJiaW5kRW52IjoiWFRSRUFNX0JJTkQiLCJwb3J0RW52IjoiWFRSRUFNX1BPUlQifSwic2V0dGluZ3MiOlt7ImtleSI6InNlcnZlciIsImVudiI6IlhUUkVBTV9TRVJWRVIiLCJ0eXBlIjoidXJsIiwicmVxdWlyZWQiOnRydWUsInBhZ2UiOiJhY2NvdW50IiwibGFiZWwiOnsiY3MiOiJBZHJlc2Egc2VydmVydSIsImVuIjoiU2VydmVyIGFkZHJlc3MifSwiaGVscCI6eyJjcyI6Ik5hcMWZLiBodHRwOi8vaXB0di5leGFtcGxlLm5ldDo4MDgwIOKAkyBvZCBwb3NreXRvdmF0ZWxlLiIsImVuIjoiRS5nLiBodHRwOi8vaXB0di5leGFtcGxlLm5ldDo4MDgwIOKAkyBmcm9tIHlvdXIgcHJvdmlkZXIuIn19LHsia2V5IjoidXNlcm5hbWUiLCJlbnYiOiJYVFJFQU1fVVNFUk5BTUUiLCJ0eXBlIjoic2VjcmV0IiwicmVxdWlyZWQiOnRydWUsInBhZ2UiOiJhY2NvdW50IiwibGFiZWwiOnsiY3MiOiJVxb5pdmF0ZWxza8OpIGptw6lubyIsImVuIjoiVXNlcm5hbWUifX0seyJrZXkiOiJwYXNzd29yZCIsImVudiI6IlhUUkVBTV9QQVNTV09SRCIsInR5cGUiOiJzZWNyZXQiLCJyZXF1aXJlZCI6dHJ1ZSwicGFnZSI6ImFjY291bnQiLCJsYWJlbCI6eyJjcyI6Ikhlc2xvIiwiZW4iOiJQYXNzd29yZCJ9fSx7ImtleSI6ImJyb3dzZS1zaXplIiwiZW52IjoiWFRSRUFNX0JST1dTRV9TSVpFIiwidHlwZSI6ImNob2ljZSIsImRlZmF1bHQiOiIyMDAiLCJwYWdlIjoidm9kIiwibGFiZWwiOnsiY3MiOiJOb3Zpbmt5IG5hIMO6dm9kbsOtIHN0csOhbmNlIiwiZW4iOiJOZXcgdGl0bGVzIG9uIHRoZSBob21lIHBhZ2UifSwiaGVscCI6eyJjcyI6IktvbGlrIG5hcG9zbGVkeSBwxZlpZGFuw71jaCBmaWxtxa8gdWvDoXphdDsgc2VyacOhbMWvIHBvbG92aW5hLiIsImVuIjoiSG93IG1hbnkgcmVjZW50bHkgYWRkZWQgbW92aWVzIHRvIHNob3c7IGhhbGYgYXMgbWFueSBzZXJpZXMuIn0sIm9wdGlvbnMiOlt7InZhbHVlIjoiNTAiLCJsYWJlbCI6eyJjcyI6IjUwIiwiZW4iOiI1MCJ9fSx7InZhbHVlIjoiMTAwIiwibGFiZWwiOnsiY3MiOiIxMDAiLCJlbiI6IjEwMCJ9fSx7InZhbHVlIjoiMjAwIiwibGFiZWwiOnsiY3MiOiIyMDAiLCJlbiI6IjIwMCJ9fV19LHsia2V5IjoibGl2ZS1mb3JtYXQiLCJlbnYiOiJYVFJFQU1fTElWRV9GT1JNQVQiLCJ0eXBlIjoiY2hvaWNlIiwiZGVmYXVsdCI6InRzIiwicGFnZSI6ImxpdmUiLCJsYWJlbCI6eyJjcyI6IkZvcm3DoXQgc3RyZWFtdSIsImVuIjoiU3RyZWFtIGZvcm1hdCJ9LCJoZWxwIjp7ImNzIjoiSmFrIHNpIHNlcnZlciBzdGFuaWNpIG9kIHBvc2t5dG92YXRlbGUgc3TDoWhuZS4iLCJlbiI6IkhvdyB0aGUgc2VydmVyIGZldGNoZXMgYSBjaGFubmVsIGZyb20gdGhlIHByb3ZpZGVyLiJ9LCJvcHRpb25zIjpbeyJ2YWx1ZSI6InRzIiwibGFiZWwiOnsiY3MiOiJNUEVHLVRTIiwiZW4iOiJNUEVHLVRTIn0sImhlbHAiOnsiY3MiOiJWw71jaG96w60sIHBvZHBvcnVqZSB2xJt0xaFpbmEgcG9za3l0b3ZhdGVsxa8iLCJlbiI6IkRlZmF1bHQsIHN1cHBvcnRlZCBieSBtb3N0IHByb3ZpZGVycyJ9fSx7InZhbHVlIjoiaGxzIiwibGFiZWwiOnsiY3MiOiJITFMgKG0zdTgpIiwiZW4iOiJITFMgKG0zdTgpIn0sImhlbHAiOnsiY3MiOiJLZHnFviBzdGFuaWNlIHYgVFMgc2VrYWrDrSBuZWJvIG5lamRvdSIsImVuIjoiV2hlbiBjaGFubmVscyBzdHV0dGVyIG9yIGZhaWwgaW4gVFMifX1dfV0sInBhZ2VzIjpbeyJpZCI6ImFjY291bnQiLCJpY29uIjoia2V5IiwibGFiZWwiOnsiY3MiOiJTZXJ2ZXIgYSDDusSNZXQiLCJlbiI6IlNlcnZlciBhbmQgYWNjb3VudCJ9LCJoZWxwIjp7ImNzIjoiQWRyZXNhIHNlcnZlcnUgcG9za3l0b3ZhdGVsZSBJUFRWIGEgcMWZaWhsYcWhb3ZhY8OtIMO6ZGFqZS4iLCJlbiI6IllvdXIgSVBUViBwcm92aWRlcidzIHNlcnZlciBhZGRyZXNzIGFuZCBjcmVkZW50aWFscy4ifX0seyJpZCI6InZvZCIsImljb24iOiJmaWxtIiwibGFiZWwiOnsiY3MiOiJWaWRlb3TDqWthIiwiZW4iOiJWaWRlbyBsaWJyYXJ5In0sImhlbHAiOnsiY3MiOiJGaWxteSBhIHNlcmnDoWx5IHBvc2t5dG92YXRlbGU7IGRvIGthdGFsb2d1IGEgaGxlZMOhbsOtIGpkb3UgamVuIHZ5YnJhbsOpIGthdGVnb3JpZSAoxb7DoWRuw6EgdnlicmFuw6EgPSB2xaFlY2hueSkuIiwiZW4iOiJUaGUgcHJvdmlkZXIncyBtb3ZpZXMgYW5kIHNlcmllczsgb25seSBzZWxlY3RlZCBjYXRlZ29yaWVzIGFyZSB1c2VkIGZvciB0aGUgY2F0YWxvZ3VlIGFuZCBzZWFyY2ggKG5vbmUgc2VsZWN0ZWQgPSBhbGwpLiJ9LCJ3aWRnZXRzIjpbInZvZC1jYXRlZ29yaWVzIl19LHsiaWQiOiJsaXZlIiwiaWNvbiI6InR2IiwibGFiZWwiOnsiY3MiOiLFvWl2w6EgVFYiLCJlbiI6IkxpdmUgVFYifSwiaGVscCI6eyJjcyI6IlN0YW5pY2UgcG9za3l0b3ZhdGVsZSBhIHByb2dyYW0gWE1MVFYuIiwiZW4iOiJUaGUgcHJvdmlkZXIncyBjaGFubmVscyBhbmQgWE1MVFYgZ3VpZGUuIn0sIndpZGdldHMiOlsibGl2ZS1jYXRlZ29yaWVzIiwibGl2ZS1zdHJlYW0iXX1dLCJ1cmwiOiJodHRwczovL2tsdWNvbi5naXRodWIuaW8vbHVtYWZyYW1lLWFkZG9ucy92MS9leHRlbnNpb25zL3h0cmVhbWNvZGVzLzAuMy4xL2x1bWFmcmFtZS1hZGRvbi14dHJlYW1jb2Rlcy0wLjMuMS56aXAiLCJzaGEyNTYiOiJhMGExMDU0ZjM3ODUzZDBmYWQzZDE2MTMyYzFhODYwZjg4MThkM2NkMTFiNGIxMDU5N2NiYWU4MzFhNTI1MmM5In0=",
+        "signature": "0+1vyOY09Q/Pkl95NNw9ZqF82w/952AUSB2VOq8nSPLAhWIbxcQA5x/+7/E/t887SWYqMAhpYo8zgmRGWAdiDA=="
+      },
+      "changelog": [
+        {
+          "version": "0.3.1",
+          "date": "2026-12-13",
+          "changes": {
+            "cs": [
+              "Spolehlivější načítání katalogu, srozumitelná chyba při neplatném výběru kategorií, názvy filmů bez značky jazyka a roku."
+            ],
+            "en": [
+              "More reliable catalogue loading, a clear error for outdated category selection, movie titles without language tag and year."
+            ]
+          }
+        },
+        {
+          "version": "0.3.0",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Vlastní stránky nastavení: Server a účet, Videotéka, Živá TV",
+              "Nastavení novinek na úvodní stránce a formátu živého streamu (TS/HLS)",
+              "Vlastní logo"
+            ],
+            "en": [
+              "Own settings pages: Server and account, Video library, Live TV",
+              "Home page new titles and live stream format (TS/HLS) settings",
+              "Own logo"
+            ]
+          }
+        },
+        {
+          "version": "0.2.4",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Videotéka: hledání po startu doplňku nebrzdí ostatní platformy"
+            ],
+            "en": [
+              "Video on demand: search right after the add-on starts no longer slows down other platforms"
+            ]
+          }
+        },
+        {
+          "version": "0.2.3",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Videotéka: opraven pád katalogu u některých názvů"
+            ],
+            "en": [
+              "Video on demand: fixed a catalog failure caused by some titles"
+            ]
+          }
+        },
+        {
+          "version": "0.2.2",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Videotéka: čisté názvy bez značek panelu a výběr kategorií ve správě doplňku"
+            ],
+            "en": [
+              "Video on demand: clean titles without panel tags and category selection in the add-on settings"
+            ]
+          }
+        },
+        {
+          "version": "0.2.1",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Videotéka: velké seznamy filmů a seriálů se načítají proudově a na pozadí"
+            ],
+            "en": [
+              "Video on demand: large movie and series lists are loaded as a stream in the background"
+            ]
+          }
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Videotéka: filmy a seriály předplatného (katalog, hledání, detail, řady a díly, přehrání přes Lumaframe Server)"
+            ],
+            "en": [
+              "Video on demand: movies and series of the subscription (catalogue, search, details, seasons and episodes, playback through Lumaframe Server)"
+            ]
+          }
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-11-22",
+          "changes": {
+            "cs": [
+              "Adresa celého programu XMLTV pro server"
+            ],
+            "en": [
+              "Full XMLTV programme guide address for the server"
+            ]
+          }
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-11-21",
+          "changes": {
+            "cs": [
+              "První verze: kategorie, stanice, stream, krátký program"
+            ],
+            "en": [
+              "First version: categories, channels, stream, short guide"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "m3u",
+      "name": "IPTV playlist (M3U)",
+      "version": "0.4.1",
+      "author": "Ondřej Klučka",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://forgejo.klucon.cz/lumaframe/lumaframe-addon-m3u",
+      "icon": "tv",
+      "description": {
+        "cs": "Živá TV z klasického IPTV: seznam stanic ve formátu M3U/M3U8 z vaší adresy, kategorie, program XMLTV a přehrávání přes Lumaframe.",
+        "en": "Live TV from classic IPTV: an M3U/M3U8 channel list from your own address, categories, XMLTV guide and playback through Lumaframe."
+      },
+      "points": [
+        "live-tv"
+      ],
+      "libraryTypes": [],
+      "domains": [],
+      "publicStreams": true,
+      "package": {
+        "url": "https://klucon.github.io/lumaframe-addons/v1/extensions/m3u/0.4.1/lumaframe-addon-m3u-0.4.1.zip",
+        "sha256": "26c3efdcd617449d7d26587efd81bff88254c995bb7e555e60f848b261d268f7",
+        "keyId": "lumaframe-2026",
+        "descriptor": "eyJpZCI6Im0zdSIsIm5hbWUiOiJJUFRWIHBsYXlsaXN0IChNM1UpIiwidmVyc2lvbiI6IjAuNC4xIiwiYXV0aG9yIjoiT25kxZllaiBLbHXEjWthIiwibGljZW5zZSI6IkFHUEwtMy4wLW9yLWxhdGVyIiwiaG9tZXBhZ2UiOiJodHRwczovL2Zvcmdlam8ua2x1Y29uLmN6L2x1bWFmcmFtZS9sdW1hZnJhbWUtYWRkb24tbTN1IiwiaWNvbiI6InR2IiwiZGVzY3JpcHRpb24iOnsiY3MiOiLFvWl2w6EgVFYgeiBrbGFzaWNrw6lobyBJUFRWOiBzZXpuYW0gc3RhbmljIHZlIGZvcm3DoXR1IE0zVS9NM1U4IHogdmHFocOtIGFkcmVzeSwga2F0ZWdvcmllLCBwcm9ncmFtIFhNTFRWIGEgcMWZZWhyw6F2w6Fuw60gcMWZZXMgTHVtYWZyYW1lLiIsImVuIjoiTGl2ZSBUViBmcm9tIGNsYXNzaWMgSVBUVjogYW4gTTNVL00zVTggY2hhbm5lbCBsaXN0IGZyb20geW91ciBvd24gYWRkcmVzcywgY2F0ZWdvcmllcywgWE1MVFYgZ3VpZGUgYW5kIHBsYXliYWNrIHRocm91Z2ggTHVtYWZyYW1lLiJ9LCJwb2ludHMiOlsibGl2ZS10diJdLCJsaWJyYXJ5VHlwZXMiOltdLCJkb21haW5zIjpbXSwiYXBpVmVyc2lvbiI6MiwicnVudGltZSI6eyJtYWluQ2xhc3MiOiJjei5rbHVjb24ubHVtYWZyYW1lLmFkZG9uLm0zdS5NYWluS3QiLCJlbnZQcmVmaXgiOiJNM1UiLCJ0b2tlbkVudiI6Ik0zVV9BRERPTl9UT0tFTiIsImJpbmRFbnYiOiJNM1VfQklORCIsInBvcnRFbnYiOiJNM1VfUE9SVCJ9LCJzZXR0aW5ncyI6W3sia2V5IjoicGxheWxpc3QiLCJlbnYiOiJNM1VfUExBWUxJU1QiLCJ0eXBlIjoidXJscyIsInJlcXVpcmVkIjp0cnVlLCJwYWdlIjoic291cmNlcyIsImxhYmVsIjp7ImNzIjoiUGxheWxpc3R5IChhZHJlc2EgbmVibyBzb3Vib3IgbmEgc2VydmVydSkiLCJlbiI6IlBsYXlsaXN0cyAoYWRkcmVzcyBvciBmaWxlIG9uIHRoZSBzZXJ2ZXIpIn19LHsia2V5IjoiZXBnIiwiZW52IjoiTTNVX0VQRyIsInR5cGUiOiJ1cmxzIiwicGFnZSI6InNvdXJjZXMiLCJsYWJlbCI6eyJjcyI6IlByb2dyYW0gWE1MVFYgKG5lcG92aW5uw6ksIGppbmFrIHogcGxheWxpc3TFrzsgYWRyZXNhIG5lYm8gc291Ym9yIG5hIHNlcnZlcnUpIiwiZW4iOiJYTUxUViBndWlkZSAob3B0aW9uYWwsIG90aGVyd2lzZSBmcm9tIHRoZSBwbGF5bGlzdHM7IGFkZHJlc3Mgb3IgZmlsZSBvbiB0aGUgc2VydmVyKSJ9fSx7ImtleSI6InJlZnJlc2giLCJlbnYiOiJNM1VfUkVGUkVTSF9NSU5VVEVTIiwidHlwZSI6ImNob2ljZSIsImRlZmF1bHQiOiIxMCIsInBhZ2UiOiJzb3VyY2VzIiwibGFiZWwiOnsiY3MiOiJPYm5vdm92YXQgcGxheWxpc3R5IiwiZW4iOiJSZWZyZXNoIHBsYXlsaXN0cyJ9LCJoZWxwIjp7ImNzIjoiSmFrIGRsb3VobyBwbGF0w60gc3Rhxb5lbsO9IHBsYXlsaXN0LCBuZcW+IHNlIHN0w6FobmUgem5vdnUuIiwiZW4iOiJIb3cgbG9uZyBhIGRvd25sb2FkZWQgcGxheWxpc3Qgc3RheXMgdmFsaWQgYmVmb3JlIGl0IGlzIGZldGNoZWQgYWdhaW4uIn0sIm9wdGlvbnMiOlt7InZhbHVlIjoiMTAiLCJsYWJlbCI6eyJjcyI6Ikthxb5kw71jaCAxMCBtaW51dCIsImVuIjoiRXZlcnkgMTAgbWludXRlcyJ9fSx7InZhbHVlIjoiNjAiLCJsYWJlbCI6eyJjcyI6Ikthxb5kb3UgaG9kaW51IiwiZW4iOiJFdmVyeSBob3VyIn19LHsidmFsdWUiOiIzNjAiLCJsYWJlbCI6eyJjcyI6Ikthxb5kw71jaCA2IGhvZGluIiwiZW4iOiJFdmVyeSA2IGhvdXJzIn19LHsidmFsdWUiOiIxNDQwIiwibGFiZWwiOnsiY3MiOiJKZWRub3UgZGVubsSbIiwiZW4iOiJPbmNlIGEgZGF5In19XX0seyJrZXkiOiJ1c2VyLWFnZW50IiwiZW52IjoiTTNVX1VTRVJfQUdFTlQiLCJ0eXBlIjoidGV4dCIsInBhZ2UiOiJsaXZlIiwibGFiZWwiOnsiY3MiOiJVc2VyLUFnZW50IHN0cmVhbcWvIiwiZW4iOiJTdHJlYW0gVXNlci1BZ2VudCJ9LCJoZWxwIjp7ImNzIjoiSmVuIGtkecW+IHBvc2t5dG92YXRlbCB2ecW+YWR1amUgdXLEjWl0w70gcMWZZWhyw6F2YcSNIChuYXDFmS4gVkxDLzMuMC4yMCkuIFByw6F6ZG7DqSA9IHbDvWNob3rDrS4iLCJlbiI6Ik9ubHkgd2hlbiB0aGUgcHJvdmlkZXIgcmVxdWlyZXMgYSBzcGVjaWZpYyBwbGF5ZXIgKGUuZy4gVkxDLzMuMC4yMCkuIEVtcHR5ID0gZGVmYXVsdC4ifX1dLCJwYWdlcyI6W3siaWQiOiJzb3VyY2VzIiwiaWNvbiI6Imdsb2JlIiwibGFiZWwiOnsiY3MiOiJaZHJvamUiLCJlbiI6IlNvdXJjZXMifSwiaGVscCI6eyJjcyI6IlBsYXlsaXN0eSBNM1UgYSBwcm9ncmFtIFhNTFRWIOKAkyBhZHJlc2EgbmVibyBzb3Vib3IgbmEgc2VydmVydSwga2HFvmTDvSBuYSB2bGFzdG7DrW0gxZnDoWRrdS4iLCJlbiI6Ik0zVSBwbGF5bGlzdHMgYW5kIFhNTFRWIGd1aWRlIOKAkyBhbiBhZGRyZXNzIG9yIGEgZmlsZSBvbiB0aGUgc2VydmVyLCBvbmUgcGVyIGxpbmUuIn19LHsiaWQiOiJsaXZlIiwiaWNvbiI6InR2IiwibGFiZWwiOnsiY3MiOiLFvWl2w6EgVFYiLCJlbiI6IkxpdmUgVFYifSwiaGVscCI6eyJjcyI6IlNrdXBpbnkgeiBwbGF5bGlzdMWvIGpzb3Uga2F0ZWdvcmllIHN0YW5pYy4iLCJlbiI6IlBsYXlsaXN0IGdyb3VwcyBhcmUgdGhlIGNoYW5uZWwgY2F0ZWdvcmllcy4ifSwid2lkZ2V0cyI6WyJsaXZlLWNhdGVnb3JpZXMiLCJsaXZlLXN0cmVhbSJdfV0sInB1YmxpY1N0cmVhbXMiOnRydWUsInVybCI6Imh0dHBzOi8va2x1Y29uLmdpdGh1Yi5pby9sdW1hZnJhbWUtYWRkb25zL3YxL2V4dGVuc2lvbnMvbTN1LzAuNC4xL2x1bWFmcmFtZS1hZGRvbi1tM3UtMC40LjEuemlwIiwic2hhMjU2IjoiMjZjM2VmZGNkNjE3NDQ5ZDdkMjY1ODdlZmQ4MWJmZjg4MjU0Yzk5NWJiN2U1NTVlNjBmODQ4YjI2MWQyNjhmNyJ9",
+        "signature": "Ga2PDG/MWTl7SzbzkGwh8KU8MXnt9jWqnRFQQz4ZOAC6VANBYZ/mHE4LoxFNRKVL+deq9F5eRD8kFl35kZYiDg=="
+      },
+      "changelog": [
+        {
+          "version": "0.4.1",
+          "date": "2026-12-13",
+          "changes": {
+            "cs": [
+              "Oprava: stanice z playlistu se znovu přehrávají (doplněk má oprávnění k veřejným streamům)."
+            ],
+            "en": [
+              "Fix: playlist channels play again (the add-on has permission for public streams)."
+            ]
+          }
+        },
+        {
+          "version": "0.4.0",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Vlastní stránky nastavení: Zdroje, Živá TV",
+              "Nastavení obnovy playlistů a User-Agent streamů",
+              "Vlastní logo"
+            ],
+            "en": [
+              "Own settings pages: Sources, Live TV",
+              "Playlist refresh and stream User-Agent settings",
+              "Own logo"
+            ]
+          }
+        },
+        {
+          "version": "0.3.0",
+          "date": "2026-11-29",
+          "changes": {
+            "cs": [
+              "Playlist a program XMLTV lze zadat i jako soubor na serveru"
+            ],
+            "en": [
+              "Playlist and XMLTV guide can also be a file on the server"
+            ]
+          }
+        },
+        {
+          "version": "0.2.0",
+          "date": "2026-11-28",
+          "changes": {
+            "cs": [
+              "Víc playlistů a víc adres programu XMLTV – každá adresa na samostatný řádek.",
+              "Adresy s parametry (např. open-epg.com/app/download.php?file=czech.xml).",
+              "Program ze všech adres url-tvg v hlavičkách playlistů."
+            ],
+            "en": [
+              "Several playlists and several XMLTV guide addresses – one address per line.",
+              "Addresses with parameters (e.g. open-epg.com/app/download.php?file=czech.xml).",
+              "Guide from all url-tvg addresses in the playlist headers."
+            ]
+          }
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-11-22",
+          "changes": {
+            "cs": [
+              "První verze: playlist M3U/M3U8 z adresy, kategorie (group-title nebo země z tvg-id), stanice, stream HLS/MPEG-TS, program XMLTV"
+            ],
+            "en": [
+              "First version: M3U/M3U8 playlist from an address, categories (group-title or country from tvg-id), channels, HLS/MPEG-TS streams, XMLTV guide"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ytdlp",
+      "name": "YT-DLP",
+      "version": "0.1.3",
+      "author": "Ondřej Klučka",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://forgejo.klucon.cz/lumaframe/lumaframe-addon-ytdlp",
+      "icon": "video",
+      "description": {
+        "cs": "Hlídá kanály a playlisty YouTube a nová videa stahuje do knihovny – s titulky, plakátem kanálu a metadaty NFO (kanál = seriál, rok = řada). Každý kanál má vlastní kvalitu, filtry, rozsah, úklid a plán. Používá yt-dlp.",
+        "en": "Watches YouTube channels and playlists and downloads new videos into the library – with subtitles, a channel poster and NFO metadata (channel = series, year = season). Each channel has its own quality, filters, range, cleanup and schedule. Uses yt-dlp."
+      },
+      "points": [
+        "downloads"
+      ],
+      "libraryTypes": [],
+      "domains": [
+        "youtube.com",
+        "www.youtube.com",
+        "m.youtube.com",
+        "youtu.be",
+        "*.googlevideo.com",
+        "*.ytimg.com",
+        "*.ggpht.com",
+        "*.googleusercontent.com",
+        "*.googleapis.com"
+      ],
+      "package": {
+        "url": "https://klucon.github.io/lumaframe-addons/v1/extensions/ytdlp/0.1.3/lumaframe-addon-ytdlp-0.1.3.zip",
+        "sha256": "1acbaa5246fae35012b45fb738eefb0d393886ce8f176179270135b11d7a0ce1",
+        "keyId": "lumaframe-2026",
+        "descriptor": "eyJpZCI6Inl0ZGxwIiwibmFtZSI6IllULURMUCIsInZlcnNpb24iOiIwLjEuMyIsImF1dGhvciI6Ik9uZMWZZWogS2x1xI1rYSIsImxpY2Vuc2UiOiJBR1BMLTMuMC1vci1sYXRlciIsImhvbWVwYWdlIjoiaHR0cHM6Ly9mb3JnZWpvLmtsdWNvbi5jei9sdW1hZnJhbWUvbHVtYWZyYW1lLWFkZG9uLXl0ZGxwIiwiaWNvbiI6InZpZGVvIiwiZGVzY3JpcHRpb24iOnsiY3MiOiJIbMOtZMOhIGthbsOhbHkgYSBwbGF5bGlzdHkgWW91VHViZSBhIG5vdsOhIHZpZGVhIHN0YWh1amUgZG8ga25paG92bnkg4oCTIHMgdGl0dWxreSwgcGxha8OhdGVtIGthbsOhbHUgYSBtZXRhZGF0eSBORk8gKGthbsOhbCA9IHNlcmnDoWwsIHJvayA9IMWZYWRhKS4gS2HFvmTDvSBrYW7DoWwgbcOhIHZsYXN0bsOtIGt2YWxpdHUsIGZpbHRyeSwgcm96c2FoLCDDumtsaWQgYSBwbMOhbi4gUG91xb7DrXbDoSB5dC1kbHAuIiwiZW4iOiJXYXRjaGVzIFlvdVR1YmUgY2hhbm5lbHMgYW5kIHBsYXlsaXN0cyBhbmQgZG93bmxvYWRzIG5ldyB2aWRlb3MgaW50byB0aGUgbGlicmFyeSDigJMgd2l0aCBzdWJ0aXRsZXMsIGEgY2hhbm5lbCBwb3N0ZXIgYW5kIE5GTyBtZXRhZGF0YSAoY2hhbm5lbCA9IHNlcmllcywgeWVhciA9IHNlYXNvbikuIEVhY2ggY2hhbm5lbCBoYXMgaXRzIG93biBxdWFsaXR5LCBmaWx0ZXJzLCByYW5nZSwgY2xlYW51cCBhbmQgc2NoZWR1bGUuIFVzZXMgeXQtZGxwLiJ9LCJwb2ludHMiOlsiZG93bmxvYWRzIl0sImxpYnJhcnlUeXBlcyI6W10sImRvbWFpbnMiOlsieW91dHViZS5jb20iLCJ3d3cueW91dHViZS5jb20iLCJtLnlvdXR1YmUuY29tIiwieW91dHUuYmUiLCIqLmdvb2dsZXZpZGVvLmNvbSIsIioueXRpbWcuY29tIiwiKi5nZ3BodC5jb20iLCIqLmdvb2dsZXVzZXJjb250ZW50LmNvbSIsIiouZ29vZ2xlYXBpcy5jb20iXSwiYXBpVmVyc2lvbiI6MywicnVudGltZSI6eyJtYWluQ2xhc3MiOiJjei5rbHVjb24ubHVtYWZyYW1lLmFkZG9uLnl0ZGxwLk1haW5LdCIsImVudlByZWZpeCI6IllURExQIiwidG9rZW5FbnYiOiJZVERMUF9BRERPTl9UT0tFTiIsImJpbmRFbnYiOiJZVERMUF9CSU5EIiwicG9ydEVudiI6IllURExQX1BPUlQifSwic2V0dGluZ3MiOlt7ImtleSI6Im1pbi1mcmVlIiwiZW52IjoiWVRETFBfTUlOX0ZSRUVfR0lCIiwidHlwZSI6Im51bWJlciIsImRlZmF1bHQiOiI1MCIsInBhZ2UiOiJnZW5lcmFsIiwibGFiZWwiOnsiY3MiOiJOZWNoYXQgdm9sbsOpIG3DrXN0byAoR2lCKSIsImVuIjoiS2VlcCBmcmVlIHNwYWNlIChHaUIpIn0sImhlbHAiOnsiY3MiOiJLZHnFviBuYSBkaXNrdSBjw61sb3bDqSBzbG/Fvmt5IHpiw712w6EgbcOpbsSbLCBzdGFob3bDoW7DrSBzZSBuZXNwdXN0w60uIiwiZW4iOiJJZiBsZXNzIGlzIGxlZnQgb24gdGhlIHRhcmdldCBmb2xkZXLigJlzIGRpc2ssIGRvd25sb2FkaW5nIGRvZXMgbm90IHN0YXJ0LiJ9fV0sInBhZ2VzIjpbeyJpZCI6ImNoYW5uZWxzIiwiaWNvbiI6InZpZGVvIiwibGFiZWwiOnsiY3MiOiJLYW7DoWx5IiwiZW4iOiJDaGFubmVscyJ9LCJoZWxwIjp7ImNzIjoiSGzDrWRhbsOpIGthbsOhbHkgYSBwbGF5bGlzdHkuIE5vdsOhIHZpZGVhIHN0w6FobmUgw7psb2hhIFN0YWhvdsOhbsOtIHBvZGxlIHBsw6FudSBrYcW+ZMOpaG8ga2Fuw6FsdTsg4oCeU3TDoWhub3V0IHRlxI/igJwgaG5lZC4iLCJlbiI6IldhdGNoZWQgY2hhbm5lbHMgYW5kIHBsYXlsaXN0cy4gVGhlIERvd25sb2FkcyB0YXNrIGZldGNoZXMgbmV3IHZpZGVvcyBvbiBlYWNoIGNoYW5uZWzigJlzIHNjaGVkdWxlOyDigJxEb3dubG9hZCBub3figJ0gcmlnaHQgYXdheS4ifSwid2lkZ2V0cyI6WyJpdGVtcyJdfSx7ImlkIjoiZ2VuZXJhbCIsImljb24iOiJnZW5lcmFsIiwibGFiZWwiOnsiY3MiOiJPYmVjbsOpIiwiZW4iOiJHZW5lcmFsIn19XSwiaXRlbXMiOnsibGFiZWwiOnsiY3MiOiJLYW7DoWx5IiwiZW4iOiJDaGFubmVscyJ9LCJ0aXRsZSI6Im5hbWUiLCJpbnRlcnZhbCI6ImludGVydmFsIiwiZ3JvdXBzIjpbeyJpZCI6ImNoYW5uZWwiLCJpY29uIjoidmlkZW8iLCJsYWJlbCI6eyJjcyI6IkthbsOhbCIsImVuIjoiQ2hhbm5lbCJ9fSx7ImlkIjoicXVhbGl0eSIsImljb24iOiJmaWxtIiwibGFiZWwiOnsiY3MiOiJLdmFsaXRhIGEgdGl0dWxreSIsImVuIjoiUXVhbGl0eSBhbmQgc3VidGl0bGVzIn19LHsiaWQiOiJmaWx0ZXJzIiwiaWNvbiI6InNlYXJjaCIsImxhYmVsIjp7ImNzIjoiRmlsdHJ5IHZpZGXDrSIsImVuIjoiVmlkZW8gZmlsdGVycyJ9fSx7ImlkIjoicmFuZ2UiLCJpY29uIjoiY2xvY2siLCJsYWJlbCI6eyJjcyI6IlJvenNhaCBhIMO6a2xpZCIsImVuIjoiUmFuZ2UgYW5kIGNsZWFudXAifSwiaGVscCI6eyJjcyI6IsOaa2xpZCBtYcW+ZSBqZW4gdmlkZWEgdG9ob3RvIGthbsOhbHUgc3Rhxb5lbsOhIGRvcGzFiGtlbTsgc21hemFuw6Egc2Ugem5vdnUgbmVzdGFodWrDrS4iLCJlbiI6IkNsZWFudXAgb25seSBkZWxldGVzIHRoaXMgY2hhbm5lbOKAmXMgdmlkZW9zIGRvd25sb2FkZWQgYnkgdGhlIGFkZC1vbjsgZGVsZXRlZCBvbmVzIGFyZSBub3QgZG93bmxvYWRlZCBhZ2Fpbi4ifX0seyJpZCI6InBsYW4iLCJpY29uIjoiZm9sZGVyIiwibGFiZWwiOnsiY3MiOiJTbG/FvmthIGEgcGzDoW4iLCJlbiI6IkZvbGRlciBhbmQgc2NoZWR1bGUifX1dLCJzZXR0aW5ncyI6W3sia2V5IjoibmFtZSIsInR5cGUiOiJ0ZXh0IiwicGFnZSI6ImNoYW5uZWwiLCJsYWJlbCI6eyJjcyI6Ik7DoXpldiIsImVuIjoiTmFtZSJ9LCJoZWxwIjp7ImNzIjoiSmFrIHNlIGthbsOhbCBqbWVudWplIHYgc2V6bmFtdS4iLCJlbiI6IkhvdyB0aGUgY2hhbm5lbCBpcyBuYW1lZCBpbiB0aGUgbGlzdC4ifSwicmVxdWlyZWQiOnRydWV9LHsia2V5IjoidXJsIiwidHlwZSI6InRleHQiLCJwYWdlIjoiY2hhbm5lbCIsImxhYmVsIjp7ImNzIjoiQWRyZXNhIiwiZW4iOiJBZGRyZXNzIn0sImhlbHAiOnsiY3MiOiJLYW7DoWwsIHBsYXlsaXN0IG5lYm8gdmlkZW8gbmEgWW91VHViZSwgbmFwxZkuIGh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL0BrYW5hbC92aWRlb3MuIiwiZW4iOiJBIFlvdVR1YmUgY2hhbm5lbCwgcGxheWxpc3Qgb3IgdmlkZW8sIGUuZy4gaHR0cHM6Ly93d3cueW91dHViZS5jb20vQGNoYW5uZWwvdmlkZW9zLiJ9LCJyZXF1aXJlZCI6dHJ1ZX0seyJrZXkiOiJoZWlnaHQiLCJ0eXBlIjoiY2hvaWNlIiwicGFnZSI6InF1YWxpdHkiLCJsYWJlbCI6eyJjcyI6Ik5lanZ5xaHFocOtIHJvemxpxaFlbsOtIiwiZW4iOiJNYXhpbXVtIHJlc29sdXRpb24ifSwiZGVmYXVsdCI6IjEwODAiLCJvcHRpb25zIjpbeyJ2YWx1ZSI6IjQ4MCIsImxhYmVsIjp7ImNzIjoiNDgwcCIsImVuIjoiNDgwcCJ9fSx7InZhbHVlIjoiNzIwIiwibGFiZWwiOnsiY3MiOiI3MjBwIiwiZW4iOiI3MjBwIn19LHsidmFsdWUiOiIxMDgwIiwibGFiZWwiOnsiY3MiOiIxMDgwcCIsImVuIjoiMTA4MHAifX0seyJ2YWx1ZSI6IjE0NDAiLCJsYWJlbCI6eyJjcyI6IjE0NDBwIiwiZW4iOiIxNDQwcCJ9fSx7InZhbHVlIjoiMjE2MCIsImxhYmVsIjp7ImNzIjoiMjE2MHAgKDRLKSIsImVuIjoiMjE2MHAgKDRLKSJ9fV19LHsia2V5IjoiY29kZWMiLCJ0eXBlIjoiY2hvaWNlIiwicGFnZSI6InF1YWxpdHkiLCJsYWJlbCI6eyJjcyI6IkZvcm3DoXQiLCJlbiI6IkZvcm1hdCJ9LCJkZWZhdWx0IjoiY29tcGF0aWJsZSIsIm9wdGlvbnMiOlt7InZhbHVlIjoiY29tcGF0aWJsZSIsImxhYmVsIjp7ImNzIjoiS29tcGF0aWJpbG7DrSAoSC4yNjQgKyBBQUMsIE1QNCkiLCJlbiI6IkNvbXBhdGlibGUgKEguMjY0ICsgQUFDLCBNUDQpIn0sImhlbHAiOnsiY3MiOiJQxZllaHJhamUga2HFvmTDqSB6YcWZw616ZW7DrSBiZXogcMWZZXZvZHUuIFZpZGVvIGJleiB0b2hvdG8gZm9ybcOhdHUgc2UgcMWZZXNrb8SNw60uIiwiZW4iOiJQbGF5cyBvbiBldmVyeSBkZXZpY2Ugd2l0aG91dCBjb252ZXJzaW9uLiBWaWRlb3Mgd2l0aG91dCB0aGlzIGZvcm1hdCBhcmUgc2tpcHBlZC4ifX0seyJ2YWx1ZSI6ImJlc3QiLCJsYWJlbCI6eyJjcyI6Ik5lamxlcMWhw60gZG9zdHVwbsO9IChNS1YpIiwiZW4iOiJCZXN0IGF2YWlsYWJsZSAoTUtWKSJ9LCJoZWxwIjp7ImNzIjoiTmFwxZkuIFZQOS9BVjEg4oCTIG1lbsWhw60gc291Ym9yeSwgc3RhcsWhw60gemHFmcOtemVuw60gamUgbW/Fvm7DoSBidWRvdSBwxZlldsOhZMSbdC4iLCJlbiI6IkUuZy4gVlA5L0FWMSDigJMgc21hbGxlciBmaWxlcywgb2xkZXIgZGV2aWNlcyBtYXkgbmVlZCBjb252ZXJzaW9uLiJ9fV19LHsia2V5Ijoic3VidGl0bGVzIiwidHlwZSI6InRleHQiLCJwYWdlIjoicXVhbGl0eSIsImxhYmVsIjp7ImNzIjoiSmF6eWt5IHRpdHVsa8WvIiwiZW4iOiJTdWJ0aXRsZSBsYW5ndWFnZXMifSwiaGVscCI6eyJjcyI6IkvDs2R5IG9kZMSbbGVuw6kgxI3DoXJrb3UsIG5hcMWZLiBjcyxlbi4gUHLDoXpkbsOpID0gYmV6IHRpdHVsa8WvLiIsImVuIjoiQ29tbWEtc2VwYXJhdGVkIGNvZGVzLCBlLmcuIGVuLGNzLiBFbXB0eSA9IG5vIHN1YnRpdGxlcy4ifSwiZGVmYXVsdCI6ImNzLGVuIn0seyJrZXkiOiJhdXRvLXN1YnMiLCJ0eXBlIjoiYm9vbGVhbiIsInBhZ2UiOiJxdWFsaXR5IiwibGFiZWwiOnsiY3MiOiJJIGF1dG9tYXRpY2vDqSB0aXR1bGt5IiwiZW4iOiJBdXRvLWdlbmVyYXRlZCBzdWJ0aXRsZXMgdG9vIn0sImhlbHAiOnsiY3MiOiJTdHJvam92xJsgdnl0dm/FmWVuw6kgdGl0dWxreSBZb3VUdWJlLCBrZHnFviBhdXRvciDFvsOhZG7DqSBuZW5haHLDoWwuIiwiZW4iOiJZb3VUdWJl4oCZcyBtYWNoaW5lLWdlbmVyYXRlZCBzdWJ0aXRsZXMgd2hlbiB0aGUgYXV0aG9yIHVwbG9hZGVkIG5vbmUuIn0sImRlZmF1bHQiOiJ0cnVlIn0seyJrZXkiOiJtaW4tZHVyYXRpb24iLCJ0eXBlIjoibnVtYmVyIiwicGFnZSI6ImZpbHRlcnMiLCJsYWJlbCI6eyJjcyI6Ik5lamtyYXTFocOtIGTDqWxrYSAoc2VrdW5keSkiLCJlbiI6Ik1pbmltdW0gbGVuZ3RoIChzZWNvbmRzKSJ9LCJoZWxwIjp7ImNzIjoiS3JhdMWhw60gdmlkZWEgc2UgcMWZZXNrb8SNw60uIDAgPSBiZXogb21lemVuw60uIiwiZW4iOiJTaG9ydGVyIHZpZGVvcyBhcmUgc2tpcHBlZC4gMCA9IG5vIGxpbWl0LiJ9LCJkZWZhdWx0IjoiOTAifSx7ImtleSI6InNraXAtc2hvcnRzIiwidHlwZSI6ImJvb2xlYW4iLCJwYWdlIjoiZmlsdGVycyIsImxhYmVsIjp7ImNzIjoiVnluZWNoYXQgU2hvcnRzIiwiZW4iOiJTa2lwIFNob3J0cyJ9LCJkZWZhdWx0IjoidHJ1ZSJ9LHsia2V5Ijoic2tpcC1saXZlIiwidHlwZSI6ImJvb2xlYW4iLCJwYWdlIjoiZmlsdGVycyIsImxhYmVsIjp7ImNzIjoiVnluZWNoYXQgxb5pdsOhIHZ5c8OtbMOhbsOtIiwiZW4iOiJTa2lwIGxpdmUgc3RyZWFtcyJ9LCJoZWxwIjp7ImNzIjoiUHJvYsOtaGFqw61jw60gYSBwbMOhbm92YW7DoSB2eXPDrWzDoW7DrS4iLCJlbiI6Ik9uZ29pbmcgYW5kIHNjaGVkdWxlZCBzdHJlYW1zLiJ9LCJkZWZhdWx0IjoidHJ1ZSJ9LHsia2V5IjoiaW5jbHVkZSIsInR5cGUiOiJ0ZXh0IiwicGFnZSI6ImZpbHRlcnMiLCJsYWJlbCI6eyJjcyI6IkplbiBzIHTEm21pdG8gc2xvdnkgdiBuw6F6dnUiLCJlbiI6Ik9ubHkgd2l0aCB0aGVzZSB3b3JkcyBpbiB0aGUgdGl0bGUifSwiaGVscCI6eyJjcyI6IlNsb3ZhIG9kZMSbbGVuw6EgxI3DoXJrb3U7IHN0YcSNw60gamVkbm8uIFByw6F6ZG7DqSA9IHbFoWVjaG5hIHZpZGVhLiIsImVuIjoiQ29tbWEtc2VwYXJhdGVkIHdvcmRzOyBhbnkgb25lIG1hdGNoZXMuIEVtcHR5ID0gYWxsIHZpZGVvcy4ifX0seyJrZXkiOiJleGNsdWRlIiwidHlwZSI6InRleHQiLCJwYWdlIjoiZmlsdGVycyIsImxhYmVsIjp7ImNzIjoiVnluZWNoYXQgcyB0xJttaXRvIHNsb3Z5IHYgbsOhenZ1IiwiZW4iOiJTa2lwIHdpdGggdGhlc2Ugd29yZHMgaW4gdGhlIHRpdGxlIn0sImhlbHAiOnsiY3MiOiJTbG92YSBvZGTEm2xlbsOhIMSNw6Fya291LiIsImVuIjoiQ29tbWEtc2VwYXJhdGVkIHdvcmRzLiJ9fSx7ImtleSI6InNpbmNlIiwidHlwZSI6InRleHQiLCJwYWdlIjoicmFuZ2UiLCJsYWJlbCI6eyJjcyI6IkplbiB2aWRlYSBvZCBkYXRhIiwiZW4iOiJPbmx5IHZpZGVvcyBzaW5jZSJ9LCJoZWxwIjp7ImNzIjoiRGF0dW0gUlJSUi1NTS1ERC4gUHLDoXpkbsOpID0gYmV6IG9tZXplbsOtLiIsImVuIjoiRGF0ZSBZWVlZLU1NLURELiBFbXB0eSA9IG5vIGxpbWl0LiJ9fSx7ImtleSI6ImxhdGVzdCIsInR5cGUiOiJudW1iZXIiLCJwYWdlIjoicmFuZ2UiLCJsYWJlbCI6eyJjcyI6IkplbiBwb3NsZWRuw61jaCBOIHZpZGXDrSIsImVuIjoiT25seSB0aGUgbGF0ZXN0IE4gdmlkZW9zIn0sImhlbHAiOnsiY3MiOiJQxZlpIGthxb5kw6kga29udHJvbGUgcHJvamRlIGplbiBOIG5lam5vdsSbasWhw61jaC4gMCA9IHbFoWVjaG5hLiIsImVuIjoiRWFjaCBjaGVjayBvbmx5IGxvb2tzIGF0IHRoZSBOIG5ld2VzdC4gMCA9IGFsbC4ifSwiZGVmYXVsdCI6IjAifSx7ImtleSI6ImtlZXAtZGF5cyIsInR5cGUiOiJudW1iZXIiLCJwYWdlIjoicmFuZ2UiLCJsYWJlbCI6eyJjcyI6Ik1hemF0IHZpZGVhIHN0YXLFocOtIG5lxb4gKGRuw60pIiwiZW4iOiJEZWxldGUgdmlkZW9zIG9sZGVyIHRoYW4gKGRheXMpIn0sImhlbHAiOnsiY3MiOiJQb2RsZSBkYXRhIHp2ZcWZZWpuxJtuw60uIDAgPSBuZW1hemF0LiIsImVuIjoiQnkgcHVibGljYXRpb24gZGF0ZS4gMCA9IGtlZXAuIn0sImRlZmF1bHQiOiIwIn0seyJrZXkiOiJrZWVwLWNvdW50IiwidHlwZSI6Im51bWJlciIsInBhZ2UiOiJyYW5nZSIsImxhYmVsIjp7ImNzIjoiUG9uZWNoYXQgbmVqdsO9xaEgTiB2aWRlw60iLCJlbiI6IktlZXAgYXQgbW9zdCBOIHZpZGVvcyJ9LCJoZWxwIjp7ImNzIjoiU3RhcsWhw60gbmFkIHRlbnRvIHBvxI1ldCBzZSBzbWHFvm91LiAwID0gbmVtYXphdC4iLCJlbiI6Ik9sZGVyIG9uZXMgYmV5b25kIHRoaXMgY291bnQgYXJlIGRlbGV0ZWQuIDAgPSBrZWVwLiJ9LCJkZWZhdWx0IjoiMCJ9LHsia2V5IjoiZm9sZGVyIiwidHlwZSI6ImZvbGRlciIsInBhZ2UiOiJwbGFuIiwibGFiZWwiOnsiY3MiOiJDw61sb3bDoSBzbG/FvmthIiwiZW4iOiJUYXJnZXQgZm9sZGVyIn0sImhlbHAiOnsiY3MiOiJTbG/FvmthIHYga25paG92bsSbIHNlcnZlcnU7IGthbsOhbCBkb3N0YW5lIHZsYXN0bsOtIHBvZHNsb8W+a3UgKEthbsOhbC9TZWFzb24gUlJSUikuIiwiZW4iOiJBIGZvbGRlciBpbiBhIHNlcnZlciBsaWJyYXJ5OyB0aGUgY2hhbm5lbCBnZXRzIGl0cyBvd24gc3ViZm9sZGVyIChDaGFubmVsL1NlYXNvbiBZWVlZKS4ifSwicmVxdWlyZWQiOnRydWV9LHsia2V5IjoiaW50ZXJ2YWwiLCJ0eXBlIjoibnVtYmVyIiwicGFnZSI6InBsYW4iLCJsYWJlbCI6eyJjcyI6IktvbnRyb2xvdmF0IGthxb5kw71jaCAoaG9kaW4pIiwiZW4iOiJDaGVjayBldmVyeSAoaG91cnMpIn0sImhlbHAiOnsiY3MiOiJKYWsgxI1hc3RvIGhsZWRhdCBub3bDoSB2aWRlYS4gw5psb2hhIFN0YWhvdsOhbsOtIGLEm8W+w60ga2HFvmTDvWNoIDE1IG1pbnV0LiIsImVuIjoiSG93IG9mdGVuIHRvIGxvb2sgZm9yIG5ldyB2aWRlb3MuIFRoZSBEb3dubG9hZHMgdGFzayBydW5zIGV2ZXJ5IDE1IG1pbnV0ZXMuIn0sImRlZmF1bHQiOiIyNCJ9XX0sInRvb2xzIjpbImZmbXBlZyIsImZmcHJvYmUiLCJub2RlIl0sInJlc291cmNlcyI6eyJtZW1vcnkiOjEwMjQsImNwdXMiOjJ9LCJ1cmwiOiJodHRwczovL2tsdWNvbi5naXRodWIuaW8vbHVtYWZyYW1lLWFkZG9ucy92MS9leHRlbnNpb25zL3l0ZGxwLzAuMS4zL2x1bWFmcmFtZS1hZGRvbi15dGRscC0wLjEuMy56aXAiLCJzaGEyNTYiOiIxYWNiYWE1MjQ2ZmFlMzUwMTJiNDVmYjczOGVlZmIwZDM5Mzg4NmNlOGYxNzYxNzkyNzAxMzViMTFkN2EwY2UxIn0=",
+        "signature": "Fr8w/sGfJqfRki2Q69nxVtjZbGMI3z6tizTH4gMnx3mGhecr7CicO2CkP4tD4f/6rFd7SLhChqEhGD0BKZuMAA=="
+      },
+      "changelog": [
+        {
+          "version": "0.1.3",
+          "date": "2026-12-13",
+          "changes": {
+            "cs": [
+              "Seznam stažených videí se ukládá do vlastní složky doplňku, ne do knihovny médií; stávající archivy se při prvním stahování přesunou."
+            ],
+            "en": [
+              "The list of downloaded videos is stored in the add-on's own folder instead of the media library; existing archives are moved on the first download."
+            ]
+          }
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Test doplňku ověří, že ffmpeg a ffprobe jdou spustit",
+              "Nespojené video a zvuk se hlásí jako chyba"
+            ],
+            "en": [
+              "The add-on test checks that ffmpeg and ffprobe can run",
+              "Unmerged video and audio are reported as an error"
+            ]
+          }
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "Opravené klíče nastavení – doplněk jde nainstalovat"
+            ],
+            "en": [
+              "Fixed setting keys – the add-on can be installed"
+            ]
+          }
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-12-07",
+          "changes": {
+            "cs": [
+              "První vydání: hlídání kanálů a playlistů YouTube, nastavení pro každý kanál (kvalita a titulky, filtry, rozsah a úklid, složka a plán), NFO a plakát kanálu"
+            ],
+            "en": [
+              "First release: watching YouTube channels and playlists, per-channel settings (quality and subtitles, filters, range and cleanup, folder and schedule), NFO and channel poster"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
