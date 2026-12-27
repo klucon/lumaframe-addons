@@ -1120,6 +1120,50 @@
           }
         }
       ]
+    },
+    {
+      "id": "radio",
+      "name": "Internet radio",
+      "version": "0.1.0",
+      "author": "Ondřej Klučka",
+      "license": "AGPL-3.0-or-later",
+      "homepage": "https://forgejo.klucon.cz/lumaframe/lumaframe-addon-radio",
+      "icon": "music",
+      "description": {
+        "cs": "Internetová rádia v živé TV: stanice z komunitního adresáře Radio Browser podle země a žánru (nejposlouchanější první) a vaše vlastní stanice, s logy, oblíbenými a přehráváním na TV, mobilu i webu.",
+        "en": "Internet radio in live TV: stations from the community directory Radio Browser by country and genre (most listened first) and your own stations, with logos, favourites and playback on TV, phone and web."
+      },
+      "points": [
+        "live-tv"
+      ],
+      "libraryTypes": [],
+      "domains": [
+        "de1.api.radio-browser.info",
+        "de2.api.radio-browser.info",
+        "fi1.api.radio-browser.info"
+      ],
+      "publicStreams": true,
+      "package": {
+        "url": "https://klucon.github.io/lumaframe-addons/v1/extensions/radio/0.1.0/lumaframe-addon-radio-0.1.0.zip",
+        "sha256": "97ca04afaf6b110d67d3fc2f1f37df7368ec7052e4163ec1ced78e18f3885743",
+        "keyId": "lumaframe-2026",
+        "descriptor": "eyJpZCI6InJhZGlvIiwibmFtZSI6IkludGVybmV0IHJhZGlvIiwidmVyc2lvbiI6IjAuMS4wIiwiYXV0aG9yIjoiT25kxZllaiBLbHXEjWthIiwibGljZW5zZSI6IkFHUEwtMy4wLW9yLWxhdGVyIiwiaG9tZXBhZ2UiOiJodHRwczovL2Zvcmdlam8ua2x1Y29uLmN6L2x1bWFmcmFtZS9sdW1hZnJhbWUtYWRkb24tcmFkaW8iLCJpY29uIjoibXVzaWMiLCJkZXNjcmlwdGlvbiI6eyJjcyI6IkludGVybmV0b3bDoSByw6FkaWEgdiDFvml2w6kgVFY6IHN0YW5pY2UgeiBrb211bml0bsOtaG8gYWRyZXPDocWZZSBSYWRpbyBCcm93c2VyIHBvZGxlIHplbcSbIGEgxb7DoW5ydSAobmVqcG9zbG91Y2hhbsSbasWhw60gcHJ2bsOtKSBhIHZhxaFlIHZsYXN0bsOtIHN0YW5pY2UsIHMgbG9neSwgb2Jsw61iZW7DvW1pIGEgcMWZZWhyw6F2w6Fuw61tIG5hIFRWLCBtb2JpbHUgaSB3ZWJ1LiIsImVuIjoiSW50ZXJuZXQgcmFkaW8gaW4gbGl2ZSBUVjogc3RhdGlvbnMgZnJvbSB0aGUgY29tbXVuaXR5IGRpcmVjdG9yeSBSYWRpbyBCcm93c2VyIGJ5IGNvdW50cnkgYW5kIGdlbnJlIChtb3N0IGxpc3RlbmVkIGZpcnN0KSBhbmQgeW91ciBvd24gc3RhdGlvbnMsIHdpdGggbG9nb3MsIGZhdm91cml0ZXMgYW5kIHBsYXliYWNrIG9uIFRWLCBwaG9uZSBhbmQgd2ViLiJ9LCJwb2ludHMiOlsibGl2ZS10diJdLCJsaWJyYXJ5VHlwZXMiOltdLCJkb21haW5zIjpbImRlMS5hcGkucmFkaW8tYnJvd3Nlci5pbmZvIiwiZGUyLmFwaS5yYWRpby1icm93c2VyLmluZm8iLCJmaTEuYXBpLnJhZGlvLWJyb3dzZXIuaW5mbyJdLCJhcGlWZXJzaW9uIjoyLCJydW50aW1lIjp7Im1haW5DbGFzcyI6ImN6LmtsdWNvbi5sdW1hZnJhbWUuYWRkb24ucmFkaW8uTWFpbkt0IiwiZW52UHJlZml4IjoiUkFESU8iLCJ0b2tlbkVudiI6IlJBRElPX0FERE9OX1RPS0VOIiwiYmluZEVudiI6IlJBRElPX0JJTkQiLCJwb3J0RW52IjoiUkFESU9fUE9SVCJ9LCJwdWJsaWNTdHJlYW1zIjp0cnVlLCJwYWdlcyI6W3siaWQiOiJzdGF0aW9ucyIsImljb24iOiJtdXNpYyIsImxhYmVsIjp7ImNzIjoiU3RhbmljZSIsImVuIjoiU3RhdGlvbnMifSwiaGVscCI6eyJjcyI6IlplbcSbIGEgxb7DoW5yeSB6IGFkcmVzw6HFmWUgUmFkaW8gQnJvd3NlciBqc291IGthdGVnb3JpZSB2IMW+aXbDqSBUViwgdmxhc3Ruw60gc3RhbmljZSBtYWrDrSB2bGFzdG7DrSBrYXRlZ29yaWkuIiwiZW4iOiJDb3VudHJpZXMgYW5kIGdlbnJlcyBmcm9tIHRoZSBSYWRpbyBCcm93c2VyIGRpcmVjdG9yeSBhcmUgbGl2ZSBUViBjYXRlZ29yaWVzOyBvd24gc3RhdGlvbnMgaGF2ZSB0aGVpciBvd24gY2F0ZWdvcnkuIn19LHsiaWQiOiJsaXZlIiwiaWNvbiI6InR2IiwibGFiZWwiOnsiY3MiOiLFvWl2w6EgVFYiLCJlbiI6IkxpdmUgVFYifSwiaGVscCI6eyJjcyI6IkthdGVnb3JpZSBhIHN0YW5pY2UgcsOhZGnDrS4iLCJlbiI6IlJhZGlvIGNhdGVnb3JpZXMgYW5kIHN0YXRpb25zLiJ9LCJ3aWRnZXRzIjpbImxpdmUtY2F0ZWdvcmllcyIsImxpdmUtc3RyZWFtIl19XSwic2V0dGluZ3MiOlt7ImtleSI6ImNvdW50cmllcyIsImVudiI6IlJBRElPX0NPVU5UUklFUyIsInR5cGUiOiJ0ZXh0IiwicGFnZSI6InN0YXRpb25zIiwibGFiZWwiOnsiY3MiOiJaZW3EmyAoa8OzZHkgb2RkxJtsZW7DqSDEjcOhcmtvdSwgbmFwxZkuIENaLCBTSykiLCJlbiI6IkNvdW50cmllcyAoY29kZXMgc2VwYXJhdGVkIGJ5IGNvbW1hcywgZS5nLiBDWiwgU0spIn0sImhlbHAiOnsiY3MiOiJOZWpwb3Nsb3VjaGFuxJtqxaHDrSBzdGFuaWNlIGthxb5kw6kgemVtxJsgcG9kbGUgYWRyZXPDocWZZSBSYWRpbyBCcm93c2VyLiIsImVuIjoiVGhlIG1vc3QgbGlzdGVuZWQgc3RhdGlvbnMgb2YgZWFjaCBjb3VudHJ5IGFjY29yZGluZyB0byB0aGUgUmFkaW8gQnJvd3NlciBkaXJlY3RvcnkuIn19LHsia2V5IjoidGFncyIsImVudiI6IlJBRElPX1RBR1MiLCJ0eXBlIjoidGV4dCIsInBhZ2UiOiJzdGF0aW9ucyIsImxhYmVsIjp7ImNzIjoixb3DoW5yeSAoYW5nbGlja3ksIG9kZMSbbGVuw6kgxI3DoXJrb3UsIG5hcMWZLiBqYXp6LCBjbGFzc2ljYWwpIiwiZW4iOiJHZW5yZXMgKHNlcGFyYXRlZCBieSBjb21tYXMsIGUuZy4gamF6eiwgY2xhc3NpY2FsKSJ9fSx7ImtleSI6InN0YXRpb25zIiwiZW52IjoiUkFESU9fU1RBVElPTlMiLCJ0eXBlIjoidXJscyIsInBhZ2UiOiJzdGF0aW9ucyIsImxhYmVsIjp7ImNzIjoiVmxhc3Ruw60gc3RhbmljZSAobmEgxZnDoWRlazogTsOhemV2IHwgYWRyZXNhIHN0cmVhbXUgfCBsb2dvKSIsImVuIjoiT3duIHN0YXRpb25zIChvbmUgcGVyIGxpbmU6IE5hbWUgfCBzdHJlYW0gYWRkcmVzcyB8IGxvZ28pIn0sImhlbHAiOnsiY3MiOiJMb2dvIGplIG5lcG92aW5uw6k7IHN0YcSNw60gaSBzYW1vdG7DoSBhZHJlc2Egc3RyZWFtdS4iLCJlbiI6IlRoZSBsb2dvIGlzIG9wdGlvbmFsOyBhIGJhcmUgc3RyZWFtIGFkZHJlc3MgaXMgZW5vdWdoLiJ9fSx7ImtleSI6ImxpbWl0IiwiZW52IjoiUkFESU9fTElNSVQiLCJ0eXBlIjoiY2hvaWNlIiwiZGVmYXVsdCI6IjEwMCIsInBhZ2UiOiJzdGF0aW9ucyIsImxhYmVsIjp7ImNzIjoiU3RhbmljIG5hIHplbWkgbmVibyDFvsOhbnIiLCJlbiI6IlN0YXRpb25zIHBlciBjb3VudHJ5IG9yIGdlbnJlIn0sIm9wdGlvbnMiOlt7InZhbHVlIjoiMjUiLCJsYWJlbCI6eyJjcyI6IjI1IiwiZW4iOiIyNSJ9fSx7InZhbHVlIjoiNTAiLCJsYWJlbCI6eyJjcyI6IjUwIiwiZW4iOiI1MCJ9fSx7InZhbHVlIjoiMTAwIiwibGFiZWwiOnsiY3MiOiIxMDAiLCJlbiI6IjEwMCJ9fSx7InZhbHVlIjoiMjUwIiwibGFiZWwiOnsiY3MiOiIyNTAiLCJlbiI6IjI1MCJ9fSx7InZhbHVlIjoiNTAwIiwibGFiZWwiOnsiY3MiOiI1MDAiLCJlbiI6IjUwMCJ9fV19XSwidXJsIjoiaHR0cHM6Ly9rbHVjb24uZ2l0aHViLmlvL2x1bWFmcmFtZS1hZGRvbnMvdjEvZXh0ZW5zaW9ucy9yYWRpby8wLjEuMC9sdW1hZnJhbWUtYWRkb24tcmFkaW8tMC4xLjAuemlwIiwic2hhMjU2IjoiOTdjYTA0YWZhZjZiMTEwZDY3ZDNmYzJmMWYzN2RmNzM2OGVjNzA1MmU0MTYzZWMxY2VkNzhlMThmMzg4NTc0MyJ9",
+        "signature": "qL4gxKl+VnUN+e2jUISCC8AbShF1vvzSId86dNEOykcbhTkpG7kdHXRPdTe9OILxz616CCCWhvRemRejGKb4Ag=="
+      },
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-27",
+          "changes": {
+            "cs": [
+              "První vydání: internetová rádia v živé TV – stanice z adresáře Radio Browser podle země a žánru a vlastní stanice"
+            ],
+            "en": [
+              "First release: internet radio in live TV – stations from the Radio Browser directory by country and genre, and your own stations"
+            ]
+          }
+        }
+      ]
     }
   ]
 }
